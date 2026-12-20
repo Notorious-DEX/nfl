@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T22:55:53.178Z",
+  "lastUpdated": "2026-12-20T23:59:25.319Z",
   "currentWeek": 15,
   "games": [
     {
@@ -147,7 +147,7 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
                 "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/ari.png"
               },
-              "score": "0",
+              "score": "14",
               "linescores": [
                 {
                   "value": 0,
@@ -160,9 +160,14 @@
                   "period": 2
                 },
                 {
-                  "value": 0,
-                  "displayValue": "0",
+                  "value": 7,
+                  "displayValue": "7",
                   "period": 3
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 4
                 }
               ],
               "statistics": [],
@@ -293,7 +298,7 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
                 "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/nyj.png"
               },
-              "score": "17",
+              "score": "35",
               "linescores": [
                 {
                   "value": 7,
@@ -306,9 +311,14 @@
                   "period": 2
                 },
                 {
-                  "value": 0,
-                  "displayValue": "0",
+                  "value": 10,
+                  "displayValue": "10",
                   "period": 3
+                },
+                {
+                  "value": 8,
+                  "displayValue": "8",
+                  "period": 4
                 }
               ],
               "statistics": [],
@@ -338,51 +348,51 @@
           "notes": [],
           "situation": {
             "lastPlay": {
-              "id": "4018731352343",
+              "id": "4018731354118",
               "type": {
                 "id": "3",
                 "text": "Pass Incompletion"
               },
-              "text": "G.Smith pass incomplete deep right to G.Wilson. New York Jets challenged the incomplete pass ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",
+              "text": " (No Huddle, Shotgun) C.Beck pass incomplete short left to R.Virgil.",
               "scoreValue": 0,
               "team": {
-                "id": "20"
+                "id": "22"
               },
               "probability": {
                 "tiePercentage": 0,
-                "homeWinPercentage": 0.0452,
-                "awayWinPercentage": 0.9548,
+                "homeWinPercentage": 0.001,
+                "awayWinPercentage": 0.999,
                 "secondsLeft": 0
               },
               "statYardage": 0,
               "drive": {
-                "description": "1 play, 0 yards, 0:04",
+                "description": "2 plays, 5 yards, 0:22",
                 "start": {
-                  "yardLine": 56,
-                  "text": "NYJ 44"
+                  "yardLine": 9,
+                  "text": "ARI 9"
                 },
                 "timeElapsed": {
-                  "displayValue": "0:04"
+                  "displayValue": "0:22"
                 }
               },
               "start": {
-                "yardLine": 56,
+                "yardLine": 14,
                 "team": {
-                  "id": "20"
+                  "id": "22"
                 }
               },
               "end": {
-                "yardLine": 56,
+                "yardLine": 14,
                 "team": {
-                  "id": "20"
+                  "id": "22"
                 }
               },
               "athletesInvolved": [
                 {
-                  "id": "4569618",
-                  "fullName": "Garrett Wilson",
-                  "displayName": "Garrett Wilson",
-                  "shortName": "G. Wilson",
+                  "id": "4869132",
+                  "fullName": "Reggie Virgil",
+                  "displayName": "Reggie Virgil",
+                  "shortName": "R. Virgil",
                   "links": [
                     {
                       "rel": [
@@ -390,41 +400,41 @@
                         "desktop",
                         "athlete"
                       ],
-                      "href": "https://www.espn.com/nfl/player/_/id/4569618/garrett-wilson"
+                      "href": "https://www.espn.com/nfl/player/_/id/4869132/reggie-virgil"
                     }
                   ],
-                  "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569618.png",
-                  "jersey": "5",
+                  "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4869132.png",
+                  "jersey": "82",
                   "position": "WR",
                   "team": {
-                    "id": "20"
+                    "id": "22"
                   }
                 }
               ]
             },
-            "down": 2,
-            "yardLine": 56,
-            "distance": 10,
-            "downDistanceText": "2nd & 10 at NYJ 44",
-            "shortDownDistanceText": "2nd & 10",
-            "possessionText": "NYJ 44",
+            "down": 3,
+            "yardLine": 14,
+            "distance": 5,
+            "downDistanceText": "3rd & 5 at ARI 14",
+            "shortDownDistanceText": "3rd & 5",
+            "possessionText": "ARI 14",
             "isRedZone": false,
-            "homeTimeouts": 3,
-            "awayTimeouts": 2,
-            "possession": "20"
+            "homeTimeouts": 0,
+            "awayTimeouts": 1,
+            "possession": "22"
           },
           "status": {
-            "clock": 765,
-            "displayClock": "12:45",
-            "period": 3,
+            "clock": 231,
+            "displayClock": "3:51",
+            "period": 4,
             "type": {
               "id": "2",
               "name": "STATUS_IN_PROGRESS",
               "state": "in",
               "completed": false,
               "description": "In Progress",
-              "detail": "12:45 - 3rd Quarter",
-              "shortDetail": "12:45 - 3rd"
+              "detail": "3:51 - 4th Quarter",
+              "shortDetail": "3:51 - 4th"
             },
             "isTBDFlex": false
           },
@@ -444,8 +454,8 @@
               "abbreviation": "PYDS",
               "leaders": [
                 {
-                  "displayValue": "13/16, 176 YDS, 2 TD, 1 INT",
-                  "value": 176,
+                  "displayValue": "18/23, 261 YDS, 2 TD, 1 INT",
+                  "value": 261,
                   "athlete": {
                     "id": "15864",
                     "fullName": "Geno Smith",
@@ -484,13 +494,13 @@
               "abbreviation": "RYDS",
               "leaders": [
                 {
-                  "displayValue": "11 CAR, 54 YDS",
-                  "value": 54,
+                  "displayValue": "21 CAR, 77 YDS, 1 TD",
+                  "value": 77,
                   "athlete": {
-                    "id": "4427366",
-                    "fullName": "Breece Hall",
-                    "displayName": "Breece Hall",
-                    "shortName": "B. Hall",
+                    "id": "4685247",
+                    "fullName": "Braelon Allen",
+                    "displayName": "Braelon Allen",
+                    "shortName": "B. Allen",
                     "links": [
                       {
                         "rel": [
@@ -498,11 +508,11 @@
                           "desktop",
                           "athlete"
                         ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4427366/breece-hall"
+                        "href": "https://www.espn.com/nfl/player/_/id/4685247/braelon-allen"
                       }
                     ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427366.png",
-                    "jersey": "20",
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685247.png",
+                    "jersey": "0",
                     "position": {
                       "abbreviation": "RB"
                     },
@@ -524,13 +534,13 @@
               "abbreviation": "RECYDS",
               "leaders": [
                 {
-                  "displayValue": "2 REC, 65 YDS",
-                  "value": 65,
+                  "displayValue": "5 REC, 84 YDS, 1 TD",
+                  "value": 84,
                   "athlete": {
-                    "id": "4569618",
-                    "fullName": "Garrett Wilson",
-                    "displayName": "Garrett Wilson",
-                    "shortName": "G. Wilson",
+                    "id": "4699354",
+                    "fullName": "Harrison Wallace III",
+                    "displayName": "Harrison Wallace III",
+                    "shortName": "H. Wallace III",
                     "links": [
                       {
                         "rel": [
@@ -538,21 +548,21 @@
                           "desktop",
                           "athlete"
                         ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4569618/garrett-wilson"
+                        "href": "https://www.espn.com/nfl/player/_/id/4699354/harrison-wallace-iii"
                       }
                     ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569618.png",
-                    "jersey": "5",
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4699354.png",
+                    "jersey": "83",
                     "position": {
                       "abbreviation": "WR"
                     },
                     "team": {
-                      "id": "20"
+                      "id": "22"
                     },
                     "active": true
                   },
                   "team": {
-                    "id": "20"
+                    "id": "22"
                   }
                 }
               ]
@@ -647,17 +657,1400 @@
         }
       },
       "status": {
-        "clock": 765,
-        "displayClock": "12:45",
-        "period": 3,
+        "clock": 231,
+        "displayClock": "3:51",
+        "period": 4,
         "type": {
           "id": "2",
           "name": "STATUS_IN_PROGRESS",
           "state": "in",
           "completed": false,
           "description": "In Progress",
-          "detail": "12:45 - 3rd Quarter",
-          "shortDetail": "12:45 - 3rd"
+          "detail": "3:51 - 4th Quarter",
+          "shortDetail": "3:51 - 4th"
+        }
+      }
+    },
+    {
+      "id": "401873137",
+      "uid": "s:20~l:28~e:401873137",
+      "date": "2026-12-20T21:25Z",
+      "name": "Denver Broncos at Las Vegas Raiders",
+      "shortName": "DEN @ LV",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "week": {
+        "number": 15
+      },
+      "competitions": [
+        {
+          "id": "401873137",
+          "uid": "s:20~l:28~e:401873137~c:401873137",
+          "date": "2026-12-20T21:25Z",
+          "attendance": 0,
+          "type": {
+            "id": "1",
+            "abbreviation": "STD"
+          },
+          "timeValid": true,
+          "neutralSite": false,
+          "conferenceCompetition": false,
+          "playByPlayAvailable": true,
+          "recent": true,
+          "venue": {
+            "id": "6501",
+            "fullName": "Allegiant Stadium",
+            "address": {
+              "city": "Las Vegas",
+              "state": "NV",
+              "country": "USA"
+            },
+            "indoor": true
+          },
+          "competitors": [
+            {
+              "id": "13",
+              "uid": "s:20~l:28~t:13",
+              "type": "team",
+              "order": 0,
+              "homeAway": "home",
+              "team": {
+                "id": "13",
+                "uid": "s:20~l:28~t:13",
+                "location": "Las Vegas",
+                "name": "Raiders",
+                "abbreviation": "LV",
+                "displayName": "Las Vegas Raiders",
+                "shortDisplayName": "Raiders",
+                "color": "000000",
+                "alternateColor": "a5acaf",
+                "isActive": true,
+                "venue": {
+                  "id": "6501"
+                },
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "roster",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/roster/_/name/lv/las-vegas-raiders",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "roster",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:13&section=roster",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/stats/_/name/lv/las-vegas-raiders",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:13&section=stats",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/schedule/_/name/lv",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:13&section=scores",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
+                  }
+                ],
+                "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+                "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lv.png"
+              },
+              "score": "30",
+              "linescores": [
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 1
+                },
+                {
+                  "value": 17,
+                  "displayValue": "17",
+                  "period": 2
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 3
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 4
+                }
+              ],
+              "statistics": [],
+              "curatedRank": {
+                "current": 99
+              },
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Any",
+                  "type": "total",
+                  "summary": "5-8"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "1-5"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "4-3"
+                }
+              ]
+            },
+            {
+              "id": "7",
+              "uid": "s:20~l:28~t:7",
+              "type": "team",
+              "order": 1,
+              "homeAway": "away",
+              "team": {
+                "id": "7",
+                "uid": "s:20~l:28~t:7",
+                "location": "Denver",
+                "name": "Broncos",
+                "abbreviation": "DEN",
+                "displayName": "Denver Broncos",
+                "shortDisplayName": "Broncos",
+                "color": "0a2343",
+                "alternateColor": "fc4c02",
+                "isActive": true,
+                "venue": {
+                  "id": "3937"
+                },
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "roster",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/roster/_/name/den/denver-broncos",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "roster",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:7&section=roster",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/stats/_/name/den/denver-broncos",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:7&section=stats",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/schedule/_/name/den",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:7&section=scores",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
+                  }
+                ],
+                "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+                "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/den.png"
+              },
+              "score": "24",
+              "linescores": [
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 1
+                },
+                {
+                  "value": 14,
+                  "displayValue": "14",
+                  "period": 2
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 3
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 4
+                }
+              ],
+              "statistics": [],
+              "curatedRank": {
+                "current": 99
+              },
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Any",
+                  "type": "total",
+                  "summary": "10-3"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "6-0"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "4-3"
+                }
+              ]
+            }
+          ],
+          "notes": [],
+          "situation": {
+            "lastPlay": {
+              "id": "4018731373611",
+              "type": {
+                "id": "52",
+                "text": "Punt",
+                "abbreviation": "PUNT"
+              },
+              "text": " J.Crawshaw punts 55 yards to LV 23, Center-M.Fraboni, out of bounds.",
+              "scoreValue": 0,
+              "team": {
+                "id": "13"
+              },
+              "probability": {
+                "tiePercentage": 0,
+                "homeWinPercentage": 0.7108,
+                "awayWinPercentage": 0.2892,
+                "secondsLeft": 0
+              },
+              "statYardage": 0,
+              "drive": {
+                "description": "3 plays, 9 yards, 1:48",
+                "start": {
+                  "yardLine": 87,
+                  "text": "DEN 13"
+                },
+                "end": {
+                  "yardLine": 78,
+                  "text": "DEN 22"
+                },
+                "timeElapsed": {
+                  "displayValue": "1:48"
+                },
+                "result": "PUNT"
+              },
+              "start": {
+                "yardLine": 78,
+                "team": {
+                  "id": "7"
+                }
+              },
+              "end": {
+                "yardLine": 23,
+                "team": {
+                  "id": "13"
+                }
+              },
+              "athletesInvolved": [
+                {
+                  "id": "4589212",
+                  "fullName": "Jeremy Crawshaw",
+                  "displayName": "Jeremy Crawshaw",
+                  "shortName": "J. Crawshaw",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/nfl/player/_/id/4589212/jeremy-crawshaw"
+                    }
+                  ],
+                  "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4589212.png",
+                  "jersey": "16",
+                  "position": "P",
+                  "team": {
+                    "id": "7"
+                  }
+                }
+              ]
+            },
+            "down": 1,
+            "yardLine": 23,
+            "distance": 10,
+            "downDistanceText": "1st & 10 at LV 23",
+            "shortDownDistanceText": "1st & 10",
+            "possessionText": "LV 23",
+            "isRedZone": false,
+            "homeTimeouts": 3,
+            "awayTimeouts": 2,
+            "possession": "13"
+          },
+          "status": {
+            "clock": 530,
+            "displayClock": "8:50",
+            "period": 4,
+            "type": {
+              "id": "2",
+              "name": "STATUS_IN_PROGRESS",
+              "state": "in",
+              "completed": false,
+              "description": "In Progress",
+              "detail": "8:50 - 4th Quarter",
+              "shortDetail": "8:50 - 4th"
+            },
+            "isTBDFlex": false
+          },
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "CBS"
+              ]
+            }
+          ],
+          "leaders": [
+            {
+              "name": "passingYards",
+              "displayName": "Passing Leader",
+              "shortDisplayName": "PASS",
+              "abbreviation": "PYDS",
+              "leaders": [
+                {
+                  "displayValue": "23/33, 239 YDS, 2 TD, 2 INT",
+                  "value": 239,
+                  "athlete": {
+                    "id": "4426338",
+                    "fullName": "Bo Nix",
+                    "displayName": "Bo Nix",
+                    "shortName": "B. Nix",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nfl/player/_/id/4426338/bo-nix"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426338.png",
+                    "jersey": "10",
+                    "position": {
+                      "abbreviation": "QB"
+                    },
+                    "team": {
+                      "id": "7"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "7"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "rushingYards",
+              "displayName": "Rushing Leader",
+              "shortDisplayName": "RUSH",
+              "abbreviation": "RYDS",
+              "leaders": [
+                {
+                  "displayValue": "3 CAR, 67 YDS, 1 TD",
+                  "value": 67,
+                  "athlete": {
+                    "id": "4837248",
+                    "fullName": "Fernando Mendoza",
+                    "displayName": "Fernando Mendoza",
+                    "shortName": "F. Mendoza",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nfl/player/_/id/4837248/fernando-mendoza"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4837248.png",
+                    "jersey": "15",
+                    "position": {
+                      "abbreviation": "QB"
+                    },
+                    "team": {
+                      "id": "13"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "13"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "receivingYards",
+              "displayName": "Receiving Leader",
+              "shortDisplayName": "REC",
+              "abbreviation": "RECYDS",
+              "leaders": [
+                {
+                  "displayValue": "7 REC, 98 YDS",
+                  "value": 98,
+                  "athlete": {
+                    "id": "4432665",
+                    "fullName": "Brock Bowers",
+                    "displayName": "Brock Bowers",
+                    "shortName": "B. Bowers",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nfl/player/_/id/4432665/brock-bowers"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432665.png",
+                    "jersey": "89",
+                    "position": {
+                      "abbreviation": "TE"
+                    },
+                    "team": {
+                      "id": "13"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "13"
+                  }
+                }
+              ]
+            }
+          ],
+          "format": {
+            "regulation": {
+              "periods": 4
+            },
+            "overtime": {
+              "periods": 1
+            }
+          },
+          "startDate": "2026-12-20T21:25Z",
+          "broadcast": "CBS",
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "CBS"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "highlights": []
+        }
+      ],
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "live",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/game?gameId=401873137",
+          "text": "Gamecast",
+          "shortText": "Gamecast",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "boxscore",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873137",
+          "text": "Box Score",
+          "shortText": "Box Score",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "pbp",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873137",
+          "text": "Play-by-Play",
+          "shortText": "Play-by-Play",
+          "isExternal": false,
+          "isPremium": false
+        }
+      ],
+      "weather": {
+        "displayValue": "1",
+        "temperature": 61,
+        "highTemperature": 61,
+        "conditionId": "Sunny",
+        "link": {
+          "language": "en-US",
+          "rel": [
+            "89118"
+          ],
+          "href": "http://www.accuweather.com/en/us/allegiant-stadium-nv/89101/current-weather/209206_poi?lang=en-us",
+          "text": "Weather",
+          "shortText": "Weather",
+          "isExternal": true,
+          "isPremium": false
+        }
+      },
+      "status": {
+        "clock": 530,
+        "displayClock": "8:50",
+        "period": 4,
+        "type": {
+          "id": "2",
+          "name": "STATUS_IN_PROGRESS",
+          "state": "in",
+          "completed": false,
+          "description": "In Progress",
+          "detail": "8:50 - 4th Quarter",
+          "shortDetail": "8:50 - 4th"
+        }
+      },
+      "tuneInPrompt": {
+        "id": "5c7988a2c47e9",
+        "isAutomated": false,
+        "title": "Defensive Takeover",
+        "description": "Tune-in Prompt 401873137",
+        "caption": "Jermod McCoy has 2 INTs.",
+        "dateModified": "2026-12-20T23:35:34Z",
+        "rating": "Unrated",
+        "shortText": "Jermod McCoy has 2 INTs.",
+        "longText": "Jermod McCoy has 2 INTs.",
+        "images": [
+          {
+            "href": "https://a.espncdn.com/i/headshots/nfl/players/full/5157289.png",
+            "alt": "Jermod McCoy"
+          }
+        ],
+        "imageType": "playerHeadshot",
+        "backgroundImages": [
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+            "width": 500,
+            "height": 500,
+            "rel": [
+              "full",
+              "default"
+            ]
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lv.png",
+            "width": 500,
+            "height": 500,
+            "rel": [
+              "full",
+              "dark"
+            ]
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+            "width": 500,
+            "height": 500,
+            "rel": [
+              "full",
+              "scoreboard"
+            ]
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lv.png",
+            "width": 500,
+            "height": 500,
+            "rel": [
+              "full",
+              "scoreboard",
+              "dark"
+            ]
+          }
+        ],
+        "color": "000000",
+        "alternateColor": "a5acaf",
+        "categoryGuid": "bdb7fee9-c6ad-3975-8252-21a396d6b154"
+      }
+    },
+    {
+      "id": "401873136",
+      "uid": "s:20~l:28~e:401873136",
+      "date": "2026-12-20T21:25Z",
+      "name": "Dallas Cowboys at Los Angeles Rams",
+      "shortName": "DAL @ LAR",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "week": {
+        "number": 15
+      },
+      "competitions": [
+        {
+          "id": "401873136",
+          "uid": "s:20~l:28~e:401873136~c:401873136",
+          "date": "2026-12-20T21:25Z",
+          "attendance": 0,
+          "type": {
+            "id": "1",
+            "abbreviation": "STD"
+          },
+          "timeValid": true,
+          "neutralSite": false,
+          "conferenceCompetition": false,
+          "playByPlayAvailable": true,
+          "recent": true,
+          "venue": {
+            "id": "7065",
+            "fullName": "SoFi Stadium",
+            "address": {
+              "city": "Inglewood",
+              "state": "CA",
+              "country": "USA"
+            },
+            "indoor": false
+          },
+          "competitors": [
+            {
+              "id": "14",
+              "uid": "s:20~l:28~t:14",
+              "type": "team",
+              "order": 0,
+              "homeAway": "home",
+              "team": {
+                "id": "14",
+                "uid": "s:20~l:28~t:14",
+                "location": "Los Angeles",
+                "name": "Rams",
+                "abbreviation": "LAR",
+                "displayName": "Los Angeles Rams",
+                "shortDisplayName": "Rams",
+                "color": "003594",
+                "alternateColor": "ffd100",
+                "isActive": true,
+                "venue": {
+                  "id": "477"
+                },
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "roster",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/roster/_/name/lar/los-angeles-rams",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "roster",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:14&section=roster",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/stats/_/name/lar/los-angeles-rams",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:14&section=stats",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/schedule/_/name/lar",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:14&section=scores",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
+                  }
+                ],
+                "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+                "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png"
+              },
+              "score": "30",
+              "linescores": [
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 1
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 2
+                },
+                {
+                  "value": 16,
+                  "displayValue": "16",
+                  "period": 3
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 4
+                }
+              ],
+              "statistics": [],
+              "curatedRank": {
+                "current": 99
+              },
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Any",
+                  "type": "total",
+                  "summary": "7-6"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "3-4"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "4-2"
+                }
+              ]
+            },
+            {
+              "id": "6",
+              "uid": "s:20~l:28~t:6",
+              "type": "team",
+              "order": 1,
+              "homeAway": "away",
+              "team": {
+                "id": "6",
+                "uid": "s:20~l:28~t:6",
+                "location": "Dallas",
+                "name": "Cowboys",
+                "abbreviation": "DAL",
+                "displayName": "Dallas Cowboys",
+                "shortDisplayName": "Cowboys",
+                "color": "002a5c",
+                "alternateColor": "b0b7bc",
+                "isActive": true,
+                "venue": {
+                  "id": "3687"
+                },
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "roster",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/roster/_/name/dal/dallas-cowboys",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "roster",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:6&section=roster",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/stats/_/name/dal/dallas-cowboys",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:6&section=stats",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/schedule/_/name/dal",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:6&section=scores",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
+                  }
+                ],
+                "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+                "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/dal.png"
+              },
+              "score": "20",
+              "linescores": [
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 1
+                },
+                {
+                  "value": 13,
+                  "displayValue": "13",
+                  "period": 2
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 3
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 4
+                }
+              ],
+              "statistics": [],
+              "curatedRank": {
+                "current": 99
+              },
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Any",
+                  "type": "total",
+                  "summary": "5-8"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "2-5"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "3-3"
+                }
+              ]
+            }
+          ],
+          "notes": [],
+          "situation": {
+            "lastPlay": {
+              "id": "4018731363277",
+              "type": {
+                "id": "74",
+                "text": "Official Timeout",
+                "abbreviation": "Off TO"
+              },
+              "text": "Official Timeout at 05:13.",
+              "scoreValue": 0,
+              "team": {
+                "id": "14"
+              },
+              "probability": {
+                "tiePercentage": 0,
+                "homeWinPercentage": 0.9704,
+                "awayWinPercentage": 0.02959999999999996,
+                "secondsLeft": 0
+              },
+              "statYardage": 0,
+              "drive": {
+                "description": "9 plays, 60 yards, 5:41",
+                "start": {
+                  "yardLine": 40,
+                  "text": "LAR 40"
+                },
+                "end": {
+                  "yardLine": 100,
+                  "text": "DAL 0"
+                },
+                "timeElapsed": {
+                  "displayValue": "5:41"
+                },
+                "result": "TD"
+              },
+              "start": {
+                "yardLine": 35,
+                "team": {
+                  "id": "14"
+                }
+              },
+              "end": {
+                "yardLine": 35,
+                "team": {
+                  "id": "14"
+                }
+              }
+            },
+            "down": -1,
+            "yardLine": 35,
+            "distance": 0,
+            "isRedZone": true,
+            "homeTimeouts": 3,
+            "awayTimeouts": 3,
+            "possession": "14"
+          },
+          "status": {
+            "clock": 313,
+            "displayClock": "5:13",
+            "period": 4,
+            "type": {
+              "id": "2",
+              "name": "STATUS_IN_PROGRESS",
+              "state": "in",
+              "completed": false,
+              "description": "In Progress",
+              "detail": "5:13 - 4th Quarter",
+              "shortDetail": "5:13 - 4th"
+            },
+            "isTBDFlex": false
+          },
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "CBS"
+              ]
+            }
+          ],
+          "leaders": [
+            {
+              "name": "passingYards",
+              "displayName": "Passing Leader",
+              "shortDisplayName": "PASS",
+              "abbreviation": "PYDS",
+              "leaders": [
+                {
+                  "displayValue": "23/27, 175 YDS, 2 TD",
+                  "value": 175,
+                  "athlete": {
+                    "id": "12483",
+                    "fullName": "Matthew Stafford",
+                    "displayName": "Matthew Stafford",
+                    "shortName": "M. Stafford",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nfl/player/_/id/12483/matthew-stafford"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/12483.png",
+                    "jersey": "9",
+                    "position": {
+                      "abbreviation": "QB"
+                    },
+                    "team": {
+                      "id": "14"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "14"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "rushingYards",
+              "displayName": "Rushing Leader",
+              "shortDisplayName": "RUSH",
+              "abbreviation": "RYDS",
+              "leaders": [
+                {
+                  "displayValue": "20 CAR, 123 YDS, 1 TD",
+                  "value": 123,
+                  "athlete": {
+                    "id": "4429096",
+                    "fullName": "Blake Corum",
+                    "displayName": "Blake Corum",
+                    "shortName": "B. Corum",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nfl/player/_/id/4429096/blake-corum"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429096.png",
+                    "jersey": "24",
+                    "position": {
+                      "abbreviation": "RB"
+                    },
+                    "team": {
+                      "id": "14"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "14"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "receivingYards",
+              "displayName": "Receiving Leader",
+              "shortDisplayName": "REC",
+              "abbreviation": "RECYDS",
+              "leaders": [
+                {
+                  "displayValue": "4 REC, 82 YDS",
+                  "value": 82,
+                  "athlete": {
+                    "id": "4426354",
+                    "fullName": "George Pickens",
+                    "displayName": "George Pickens",
+                    "shortName": "G. Pickens",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nfl/player/_/id/4426354/george-pickens"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426354.png",
+                    "jersey": "3",
+                    "position": {
+                      "abbreviation": "WR"
+                    },
+                    "team": {
+                      "id": "6"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "6"
+                  }
+                }
+              ]
+            }
+          ],
+          "format": {
+            "regulation": {
+              "periods": 4
+            },
+            "overtime": {
+              "periods": 1
+            }
+          },
+          "startDate": "2026-12-20T21:25Z",
+          "broadcast": "CBS",
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "CBS"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "highlights": []
+        }
+      ],
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "live",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/game?gameId=401873136",
+          "text": "Gamecast",
+          "shortText": "Gamecast",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "boxscore",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873136",
+          "text": "Box Score",
+          "shortText": "Box Score",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "pbp",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873136",
+          "text": "Play-by-Play",
+          "shortText": "Play-by-Play",
+          "isExternal": false,
+          "isPremium": false
+        }
+      ],
+      "weather": {
+        "displayValue": "2",
+        "temperature": 68,
+        "highTemperature": 68,
+        "conditionId": "Mostly sunny",
+        "link": {
+          "language": "en-US",
+          "rel": [
+            "90301"
+          ],
+          "href": "http://www.accuweather.com/en/us/sofi-stadium-ca/90301/current-weather/209205_poi?lang=en-us",
+          "text": "Weather",
+          "shortText": "Weather",
+          "isExternal": true,
+          "isPremium": false
+        }
+      },
+      "status": {
+        "clock": 313,
+        "displayClock": "5:13",
+        "period": 4,
+        "type": {
+          "id": "2",
+          "name": "STATUS_IN_PROGRESS",
+          "state": "in",
+          "completed": false,
+          "description": "In Progress",
+          "detail": "5:13 - 4th Quarter",
+          "shortDetail": "5:13 - 4th"
         }
       }
     },
@@ -1360,8 +2753,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $161",
-              "numberAvailable": 894,
+              "summary": "Tickets as low as $165",
+              "numberAvailable": 707,
               "links": [
                 {
                   "href": "https://www.vividseats.com/minnesota-vikings-tickets-minneapolis-us-bank-stadium-3-6-2027/production/6492310?wsUser=717"
@@ -1395,7 +2788,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -1411,7 +2804,7 @@
                     ]
                   }
                 ],
-                "displayName": "DraftKings"
+                "displayName": "Draft Kings"
               },
               "details": "MIN -3.5",
               "overUnder": 46.5,
@@ -1447,14 +2840,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-181",
+                    "odds": "-186",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118146%3Foutcomes%3D0ML84695579_1",
                       "text": "Home Bet",
@@ -1479,14 +2872,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+152",
+                    "odds": "+156",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118146%3Foutcomes%3D0ML84695579_3",
                       "text": "Away Bet",
@@ -1588,7 +2981,7 @@
                 "over": {
                   "close": {
                     "line": "o46.5",
-                    "odds": "-109",
+                    "odds": "-110",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1622,7 +3015,7 @@
                 "under": {
                   "close": {
                     "line": "u46.5",
-                    "odds": "-110",
+                    "odds": "-109",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2203,24 +3596,6 @@
                 "current": 99
               },
               "statistics": [],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "7-6"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "4-2"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "3-4"
-                }
-              ],
               "leaders": [
                 {
                   "name": "passingLeader",
@@ -2341,6 +3716,24 @@
                       }
                     }
                   ]
+                }
+              ],
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Any",
+                  "type": "total",
+                  "summary": "7-6"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "4-2"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "3-4"
                 }
               ]
             }
@@ -2503,7 +3896,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $136",
-              "numberAvailable": 2740,
+              "numberAvailable": 2651,
               "links": [
                 {
                   "href": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-5-2026/production/6491112?wsUser=717"
@@ -2556,7 +3949,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -2574,7 +3967,7 @@
                 ]
               },
               "details": "KC -10.5",
-              "overUnder": 36.5,
+              "overUnder": 37.5,
               "spread": -10.5,
               "awayTeamOdds": {
                 "favorite": false,
@@ -2614,7 +4007,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0ML84695700_1",
                       "text": "Home Bet",
@@ -2639,14 +4032,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+441",
+                    "odds": "+440",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0ML84695700_3",
                       "text": "Away Bet",
@@ -2747,8 +4140,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o36.5",
-                    "odds": "-119",
+                    "line": "o37.5",
+                    "odds": "-101",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2756,7 +4149,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0OU84695700O3650_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0OU84695700O3750_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -2769,7 +4162,7 @@
                           "gameId": 401873139,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:36.5"
+                          "betDetails": "Over:37.5"
                         }
                       }
                     }
@@ -2781,8 +4174,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u36.5",
-                    "odds": "-101",
+                    "line": "u37.5",
+                    "odds": "-119",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2790,7 +4183,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0OU84695700U3650_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0OU84695700U3750_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -2803,7 +4196,7 @@
                           "gameId": 401873139,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:36.5"
+                          "betDetails": "Under:37.5"
                         }
                       }
                     }
@@ -3809,7 +5202,37 @@
   "injuries": {
     "Arizona Cardinals": [
       {
-        "longComment": "questionable",
+        "longComment": "Collier picked up a knee injury in the second half, and his day has now officially come to an early end. In his absence, Zach Carter is a top candidate to see an increase in workload at defensive tackle.",
+        "status": "Questionable",
+        "athlete": {
+          "displayName": "L.J. Collier",
+          "position": "DE"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
+        "longComment": "Slovis was on the receiving end of a big hit to his midsection on his interception early in the third quarter, and after being diagnosed with an abdominal injury, he'll finish Week 15 having completed seven of 17 passes for 117 yards, no touchdowns and the pick to go with two rushes for zero yards. Rookie third-round pick Carson Beck has stepped in for Slovis under center.",
+        "status": "Out",
+        "athlete": {
+          "displayName": "Kedon Slovis",
+          "position": "QB"
+        },
+        "depthChartPosition": 1,
+        "depthChartOrder": 1,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
+        "longComment": "Williams sustained a knee injury in the first half of Sunday's game against the Jets. The right tackle was promptly ruled out and will not return to the contest, leaving Elijah Wilkinson as the most likely option to finish the rest of the game with the rest of the Cardinals' starting offensive line.",
         "status": "Questionable",
         "athlete": {
           "displayName": "Jayden Williams",
@@ -4500,6 +5923,21 @@
     ],
     "Dallas Cowboys": [
       {
+        "longComment": "questionable",
+        "status": "Questionable",
+        "athlete": {
+          "displayName": "Cobie Durant",
+          "position": "CB"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
         "longComment": "Ferguson logged three straight limited listings during Week 15 prep and was listed as questionable for Sunday's matchup, but he won't put an end to a four-game absence, which was forecast after Jeremy Fowler of ESPN reported earlier Sunday that the tight end \"is not a slam dunk\" to return to action. With Ferguson again out of the lineup, Brevyn Spann-Ford, Luke Schoonmaker and James Mitchell will handle TE duties for the Cowboys.",
         "status": "Out",
         "athlete": {
@@ -4547,7 +5985,7 @@
     ],
     "Denver Broncos": [
       {
-        "longComment": "questionable",
+        "longComment": "Singleton was briefly sidelined with an ankle injury prior to halftime, but the linebacker has since returned to action. He'll continue to operate as a key cog of Denver's defensive versus Las Vegas.",
         "status": "Questionable",
         "athlete": {
           "displayName": "Alex Singleton",
@@ -4562,7 +6000,7 @@
         }
       },
       {
-        "longComment": "McGlinchey suffered an ankle injury late in the first quarter, and his status for the rest of the game is now uncertain. In his absence, Alex Palczewski has taken over at right tackle versus Las Vegas.",
+        "longComment": "McGlinchey sustained an ankle injury early in the first half, and his day has now officially come to a premature end. Alex Palczewski will continue to operate as the team's starting right tackle in McGlinchey's absence.",
         "status": "Questionable",
         "athlete": {
           "displayName": "Mike McGlinchey",
@@ -4609,11 +6047,101 @@
     ],
     "Detroit Lions": [
       {
-        "longComment": "Carter missed last Sunday's win over the Titans due to the same injury and was limited in practice all of this week. He was initially deemed questionable to face Minnesota but was downgraded to out Saturday and isn't traveling with the team. Carter had been working as Detroit's primary kickoff and punt returner, so someone else -- perhaps Jacob Saylors and/or Jabari Small -- will need to step into those roles Sunday.",
+        "longComment": "inactive",
+        "status": "Out",
+        "athlete": {
+          "displayName": "Sione Vaki",
+          "position": "RB"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
+        "longComment": "inactive",
+        "status": "Out",
+        "athlete": {
+          "displayName": "Isiah Pacheco",
+          "position": "RB"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
+        "longComment": "inactive",
+        "status": "Out",
+        "athlete": {
+          "displayName": "Ennis Rakestraw Jr.",
+          "position": "CB"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
+        "longComment": "inactive",
+        "status": "Out",
+        "athlete": {
+          "displayName": "Tyler Lacy",
+          "position": "DT"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
+        "longComment": "inactive",
+        "status": "Out",
+        "athlete": {
+          "displayName": "Blake Miller",
+          "position": "OT"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
+        "longComment": "inactive",
         "status": "Out",
         "athlete": {
           "displayName": "DeAndre Carter",
           "position": "WR"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
+        "longComment": "inactive",
+        "status": "Out",
+        "athlete": {
+          "displayName": "Devin Cochran",
+          "position": "OT"
         },
         "depthChartPosition": null,
         "depthChartOrder": null,
@@ -4639,101 +6167,11 @@
         }
       },
       {
-        "longComment": "Rakestraw was limited at practice all week, but there's still at least a chance he'll return from a four-game absence in Week 15. If he can't go, however, veteran D.J. Reed should continue to see an increased snap count at cornerback Sunday.",
-        "status": "Questionable",
-        "athlete": {
-          "displayName": "Ennis Rakestraw Jr.",
-          "position": "CB"
-        },
-        "depthChartPosition": null,
-        "depthChartOrder": null,
-        "source": {
-          "id": "1",
-          "description": "basic/manual",
-          "state": "basic"
-        }
-      },
-      {
-        "longComment": "Lacy was sidelined all week during practice, and he'll sit out his second straight game as he continues to nurse a nagging shoulder injury. With him out, Eric O'Neill projects to see an uptick in reps on the defensive line in Week 15.",
-        "status": "Out",
-        "athlete": {
-          "displayName": "Tyler Lacy",
-          "position": "DT"
-        },
-        "depthChartPosition": null,
-        "depthChartOrder": null,
-        "source": {
-          "id": "1",
-          "description": "basic/manual",
-          "state": "basic"
-        }
-      },
-      {
         "longComment": "Harper was cleared to practice Wednesday for the first time since landing on injured reserve in late September due to an ankle injury. He was a full participant in all three practices during Week 15 prep, but he's not quite ready to be activated from IR. Harper's next chance to play is Week 16 against the Giants on Monday, Dec. 28.",
         "status": "Injured Reserve",
         "athlete": {
           "displayName": "Thomas Harper",
           "position": "S"
-        },
-        "depthChartPosition": null,
-        "depthChartOrder": null,
-        "source": {
-          "id": "1",
-          "description": "basic/manual",
-          "state": "basic"
-        }
-      },
-      {
-        "longComment": "Vaki entered concussion protocol during the second quarter of last week's win over the Titans, ending his brief stint as Detroit's lead back. Pacheco took over but is now unavailable, leaving Jacob Saylor as the probable No. 2 RB with Gibbs back in action.",
-        "status": "Out",
-        "athlete": {
-          "displayName": "Sione Vaki",
-          "position": "RB"
-        },
-        "depthChartPosition": null,
-        "depthChartOrder": null,
-        "source": {
-          "id": "1",
-          "description": "basic/manual",
-          "state": "basic"
-        }
-      },
-      {
-        "longComment": "Pacheco took 16 touches for 77 yards last week in a 31-24 win over the Titans, getting most of his work after Vaki entered concussion protocol. With Gibbs back this week and both backups sidelined, Jacob Saylors is the favorite for the No. 2 RB role against a tough Minnesota defense. Gibbs should be busy, per usual.",
-        "status": "Out",
-        "athlete": {
-          "displayName": "Isiah Pacheco",
-          "position": "RB"
-        },
-        "depthChartPosition": null,
-        "depthChartOrder": null,
-        "source": {
-          "id": "1",
-          "description": "basic/manual",
-          "state": "basic"
-        }
-      },
-      {
-        "longComment": "Coach Dan Campbell had formerly said that Cochran was expected to miss the remainder of the season but had not disclosed what injury warranted such a diagnosis. With the offensive tackle's knee injury removing him from the lineup, either Chris Hubbard or Kelvin Beachum likely will be elevated for the Lions' Week 15 game against the Vikings.",
-        "status": "Out",
-        "athlete": {
-          "displayName": "Devin Cochran",
-          "position": "OT"
-        },
-        "depthChartPosition": null,
-        "depthChartOrder": null,
-        "source": {
-          "id": "1",
-          "description": "basic/manual",
-          "state": "basic"
-        }
-      },
-      {
-        "longComment": "Miller suffered a left knee injury during Sunday's 31-24 win over the Titans, and he will now be forced to miss the remainder of the regular season. Head coach Dan Campbell noted that if the team is \"fortunate,\" there's a chance that Miller will be back in six weeks. With Penei Sewell (knee) also currently sidelined, the Lions will now be without both of their starting offensive tackles for the time being. Devin Cochran replaced Miller in Week 14, and he'll likely handle the starting role at right tackle in Week 15 against the Vikings.",
-        "status": "Out",
-        "athlete": {
-          "displayName": "Blake Miller",
-          "position": "OT"
         },
         "depthChartPosition": null,
         "depthChartOrder": null,
@@ -5310,6 +6748,21 @@
       }
     ],
     "Las Vegas Raiders": [
+      {
+        "longComment": "Crosby suffered a right shoulder injury in the third quarter, and he has since gone to the locker room to receive further evaluation. In his absence, Malcolm Koonce is a top candidate to operate in a prominent role at weakside linebacker versus Denver.",
+        "status": "Questionable",
+        "athlete": {
+          "displayName": "Maxx Crosby",
+          "position": "DE"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
       {
         "longComment": "Zuhn came down with the illness during the week and entered Sunday questionable to suit up. The rookie guard was ultimately active, but he was pulled  early in the contest and deemed questionable to return. Bryce Cabeldue has entered in Zuhn's stead.",
         "status": "Questionable",
@@ -5989,8 +7442,8 @@
     ],
     "Philadelphia Eagles": [
       {
-        "longComment": "After two consecutive ugly starts, Milton looked much more polished against a tough Seattle defense during Saturday's 25-17 loss. He completed 16 of 24 passes for 235 yards and a touchdown to go with 34 yards and a score on the ground before being carted off the field after injuring his left ankle when he was sacked with just over seven minutes remaining in the fourth quarter. Though Milton revealed afterward that he avoided any structural damage to his ankle, his injury is still believed to be significant enough to prevent him from playing in Week 16, when the Eagles will face a quick turnaround with a Thursday night matchup versus Houston. With Milton trending toward sitting out, the Eagles are preparing for Tanner McKee to make his fourth start of the season.",
-        "status": "Questionable",
+        "longComment": "Milton underwent an MRI on Sunday that revealed the extent of the ankle injury that knocked him out in the fourth quarter of Saturday's matchup. Head coach Nick Sirianni likely will touch on Milton's situation in his next media availability, which may confirm Schefter's report. For as long as Milton is sidelined, Tanner McKee will direct the Eagles offense.",
+        "status": "Doubtful",
         "athlete": {
           "displayName": "Joe Milton III",
           "position": "QB"
@@ -6549,11 +8002,11 @@
     },
     "Atlanta Falcons": {
       "correct": 18,
-      "total": 30
+      "total": 31
     },
     "Baltimore Ravens": {
       "correct": 12,
-      "total": 30
+      "total": 31
     },
     "Buffalo Bills": {
       "correct": 22,
@@ -6561,7 +8014,7 @@
     },
     "Carolina Panthers": {
       "correct": 13,
-      "total": 31
+      "total": 32
     },
     "Chicago Bears": {
       "correct": 21,
@@ -6569,11 +8022,11 @@
     },
     "Cincinnati Bengals": {
       "correct": 15,
-      "total": 30
+      "total": 31
     },
     "Cleveland Browns": {
-      "correct": 16,
-      "total": 30
+      "correct": 17,
+      "total": 31
     },
     "Dallas Cowboys": {
       "correct": 18,
@@ -6588,20 +8041,20 @@
       "total": 30
     },
     "Green Bay Packers": {
-      "correct": 19,
-      "total": 30
+      "correct": 20,
+      "total": 31
     },
     "Houston Texans": {
-      "correct": 17,
-      "total": 32
+      "correct": 18,
+      "total": 33
     },
     "Indianapolis Colts": {
       "correct": 19,
-      "total": 30
+      "total": 31
     },
     "Jacksonville Jaguars": {
-      "correct": 22,
-      "total": 31
+      "correct": 23,
+      "total": 32
     },
     "Kansas City Chiefs": {
       "correct": 21,
@@ -6620,8 +8073,8 @@
       "total": 32
     },
     "Miami Dolphins": {
-      "correct": 21,
-      "total": 30
+      "correct": 22,
+      "total": 31
     },
     "Minnesota Vikings": {
       "correct": 13,
@@ -6633,11 +8086,11 @@
     },
     "New Orleans Saints": {
       "correct": 19,
-      "total": 30
+      "total": 31
     },
     "New York Giants": {
-      "correct": 16,
-      "total": 30
+      "correct": 17,
+      "total": 31
     },
     "New York Jets": {
       "correct": 17,
@@ -6649,7 +8102,7 @@
     },
     "Pittsburgh Steelers": {
       "correct": 17,
-      "total": 31
+      "total": 32
     },
     "San Francisco 49ers": {
       "correct": 22,
@@ -6661,15 +8114,15 @@
     },
     "Tampa Bay Buccaneers": {
       "correct": 16,
-      "total": 30
+      "total": 31
     },
     "Tennessee Titans": {
       "correct": 23,
-      "total": 30
+      "total": 31
     },
     "Washington Commanders": {
       "correct": 19,
-      "total": 30
+      "total": 31
     }
   },
   "qualityWins": {
@@ -6724,10 +8177,10 @@
     },
     "Cincinnati Bengals": {
       "wins": 5,
-      "losses": 10,
-      "total": 15,
-      "winPct": 0.3333333333333333,
-      "differential": -5
+      "losses": 11,
+      "total": 16,
+      "winPct": 0.3125,
+      "differential": -6
     },
     "Indianapolis Colts": {
       "wins": 2,
@@ -6738,10 +8191,10 @@
     },
     "Miami Dolphins": {
       "wins": 1,
-      "losses": 13,
-      "total": 14,
-      "winPct": 0.07142857142857142,
-      "differential": -12
+      "losses": 14,
+      "total": 15,
+      "winPct": 0.06666666666666667,
+      "differential": -13
     },
     "New England Patriots": {
       "wins": 9,
@@ -6766,10 +8219,10 @@
     },
     "Arizona Cardinals": {
       "wins": 3,
-      "losses": 18,
-      "total": 21,
-      "winPct": 0.14285714285714285,
-      "differential": -15
+      "losses": 17,
+      "total": 20,
+      "winPct": 0.15,
+      "differential": -14
     },
     "New York Jets": {
       "wins": 1,
@@ -6800,11 +8253,11 @@
       "differential": -7
     },
     "Jacksonville Jaguars": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
-      "total": 12,
-      "winPct": 0.5833333333333334,
-      "differential": 2
+      "total": 13,
+      "winPct": 0.6153846153846154,
+      "differential": 3
     },
     "Carolina Panthers": {
       "wins": 4,
@@ -6864,10 +8317,10 @@
     },
     "Houston Texans": {
       "wins": 8,
-      "losses": 9,
-      "total": 17,
-      "winPct": 0.47058823529411764,
-      "differential": -1
+      "losses": 10,
+      "total": 18,
+      "winPct": 0.4444444444444444,
+      "differential": -2
     },
     "Buffalo Bills": {
       "wins": 15,
@@ -6877,11 +8330,11 @@
       "differential": 12
     },
     "Baltimore Ravens": {
-      "wins": 6,
+      "wins": 7,
       "losses": 11,
-      "total": 17,
-      "winPct": 0.35294117647058826,
-      "differential": -5
+      "total": 18,
+      "winPct": 0.3888888888888889,
+      "differential": -4
     },
     "Chicago Bears": {
       "wins": 15,
@@ -6920,7 +8373,7 @@
     ],
     "teams": 32,
     "snapshotAt": null,
-    "checkedAt": "2026-12-20T22:55:52.541Z",
+    "checkedAt": "2026-12-20T23:59:24.307Z",
     "detail": "Using ESPN injury report."
   },
   "seasonYear": 2026,
