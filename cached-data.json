@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T01:43:30.903Z",
+  "lastUpdated": "2026-12-20T02:40:56.380Z",
   "currentWeek": 15,
   "games": [
     {
@@ -147,12 +147,17 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
                 "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/buf.png"
               },
-              "score": "0",
+              "score": "9",
               "linescores": [
                 {
-                  "value": 0,
-                  "displayValue": "0",
+                  "value": 6,
+                  "displayValue": "6",
                   "period": 1
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 2
                 }
               ],
               "statistics": [],
@@ -283,12 +288,17 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
                 "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/chi.png"
               },
-              "score": "7",
+              "score": "14",
               "linescores": [
                 {
-                  "value": 7,
-                  "displayValue": "7",
+                  "value": 14,
+                  "displayValue": "14",
                   "period": 1
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 2
                 }
               ],
               "statistics": [],
@@ -318,52 +328,57 @@
           "notes": [],
           "situation": {
             "lastPlay": {
-              "id": "401873126548",
+              "id": "4018731261852",
               "type": {
-                "id": "24",
-                "text": "Pass Reception",
-                "abbreviation": "REC"
+                "id": "60",
+                "text": "Field Goal Missed",
+                "abbreviation": "FGM"
               },
-              "text": " C.Williams pass short left to K.Monangai to BUF 28 for 17 yards (D.Williams).",
+              "text": "C.Santos 50 yard field goal is No Good, Wide Right, Center-S.Daly, Holder-T.Taylor.",
               "scoreValue": 0,
               "team": {
-                "id": "3"
+                "id": "2"
               },
               "probability": {
                 "tiePercentage": 0,
-                "homeWinPercentage": 0.324,
-                "awayWinPercentage": 0.6759999999999999,
+                "homeWinPercentage": 0.4316,
+                "awayWinPercentage": 0.5684,
                 "secondsLeft": 0
               },
-              "statYardage": 17,
+              "statYardage": 50,
               "drive": {
-                "description": "5 plays, 49 yards, 2:21",
+                "description": "10 plays, 56 yards, 4:55",
                 "start": {
-                  "yardLine": 77,
-                  "text": "CHI 23"
+                  "yardLine": 88,
+                  "text": "CHI 12"
+                },
+                "end": {
+                  "yardLine": 32,
+                  "text": "BUF 32"
                 },
                 "timeElapsed": {
-                  "displayValue": "2:21"
-                }
+                  "displayValue": "4:55"
+                },
+                "result": "MISSED FG"
               },
               "start": {
-                "yardLine": 45,
+                "yardLine": 32,
                 "team": {
                   "id": "3"
                 }
               },
               "end": {
-                "yardLine": 28,
+                "yardLine": 32,
                 "team": {
-                  "id": "3"
+                  "id": "2"
                 }
               },
               "athletesInvolved": [
                 {
-                  "id": "4608686",
-                  "fullName": "Kyle Monangai",
-                  "displayName": "Kyle Monangai",
-                  "shortName": "K. Monangai",
+                  "id": "2980138",
+                  "fullName": "Scott Daly",
+                  "displayName": "Scott Daly",
+                  "shortName": "S. Daly",
                   "links": [
                     {
                       "rel": [
@@ -371,12 +386,12 @@
                         "desktop",
                         "athlete"
                       ],
-                      "href": "https://www.espn.com/nfl/player/_/id/4608686/kyle-monangai"
+                      "href": "https://www.espn.com/nfl/player/_/id/2980138/scott-daly"
                     }
                   ],
-                  "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4608686.png",
-                  "jersey": "25",
-                  "position": "RB",
+                  "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2980138.png",
+                  "jersey": "46",
+                  "position": "LS",
                   "team": {
                     "id": "3"
                   }
@@ -384,28 +399,28 @@
               ]
             },
             "down": 1,
-            "yardLine": 28,
+            "yardLine": 32,
             "distance": 10,
-            "downDistanceText": "1st & 10 at BUF 28",
+            "downDistanceText": "1st & 10 at BUF 32",
             "shortDownDistanceText": "1st & 10",
-            "possessionText": "BUF 28",
+            "possessionText": "BUF 32",
             "isRedZone": false,
             "homeTimeouts": 3,
             "awayTimeouts": 3,
-            "possession": "3"
+            "possession": "2"
           },
           "status": {
-            "clock": 413,
-            "displayClock": "6:53",
-            "period": 1,
+            "clock": 29,
+            "displayClock": "0:29",
+            "period": 2,
             "type": {
               "id": "2",
               "name": "STATUS_IN_PROGRESS",
               "state": "in",
               "completed": false,
               "description": "In Progress",
-              "detail": "6:53 - 1st Quarter",
-              "shortDetail": "6:53 - 1st"
+              "detail": "0:29 - 2nd Quarter",
+              "shortDetail": "0:29 - 2nd"
             },
             "isTBDFlex": false
           },
@@ -425,8 +440,8 @@
               "abbreviation": "PYDS",
               "leaders": [
                 {
-                  "displayValue": "5/6, 92 YDS",
-                  "value": 92,
+                  "displayValue": "10/16, 191 YDS",
+                  "value": 191,
                   "athlete": {
                     "id": "4431611",
                     "fullName": "Caleb Williams",
@@ -465,13 +480,13 @@
               "abbreviation": "RYDS",
               "leaders": [
                 {
-                  "displayValue": "5 CAR, 19 YDS",
-                  "value": 19,
+                  "displayValue": "8 CAR, 38 YDS, 1 TD",
+                  "value": 38,
                   "athlete": {
-                    "id": "4259545",
-                    "fullName": "D'Andre Swift",
-                    "displayName": "D'Andre Swift",
-                    "shortName": "D. Swift",
+                    "id": "4608686",
+                    "fullName": "Kyle Monangai",
+                    "displayName": "Kyle Monangai",
+                    "shortName": "K. Monangai",
                     "links": [
                       {
                         "rel": [
@@ -479,11 +494,11 @@
                           "desktop",
                           "athlete"
                         ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4259545/dandre-swift"
+                        "href": "https://www.espn.com/nfl/player/_/id/4608686/kyle-monangai"
                       }
                     ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259545.png",
-                    "jersey": "4",
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4608686.png",
+                    "jersey": "25",
                     "position": {
                       "abbreviation": "RB"
                     },
@@ -505,13 +520,13 @@
               "abbreviation": "RECYDS",
               "leaders": [
                 {
-                  "displayValue": "1 REC, 33 YDS",
-                  "value": 33,
+                  "displayValue": "5 REC, 109 YDS, 1 TD",
+                  "value": 109,
                   "athlete": {
-                    "id": "4685278",
-                    "fullName": "Luther Burden III",
-                    "displayName": "Luther Burden III",
-                    "shortName": "L. Burden III",
+                    "id": "3915416",
+                    "fullName": "DJ Moore",
+                    "displayName": "DJ Moore",
+                    "shortName": "D. Moore",
                     "links": [
                       {
                         "rel": [
@@ -519,21 +534,21 @@
                           "desktop",
                           "athlete"
                         ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4685278/luther-burden-iii"
+                        "href": "https://www.espn.com/nfl/player/_/id/3915416/dj-moore"
                       }
                     ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685278.png",
-                    "jersey": "10",
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915416.png",
+                    "jersey": "2",
                     "position": {
                       "abbreviation": "WR"
                     },
                     "team": {
-                      "id": "3"
+                      "id": "2"
                     },
                     "active": true
                   },
                   "team": {
-                    "id": "3"
+                    "id": "2"
                   }
                 }
               ]
@@ -612,8 +627,8 @@
       ],
       "weather": {
         "displayValue": "38",
-        "temperature": 33,
-        "highTemperature": 33,
+        "temperature": 30,
+        "highTemperature": 30,
         "conditionId": "Mostly cloudy",
         "link": {
           "language": "en-US",
@@ -628,17 +643,17 @@
         }
       },
       "status": {
-        "clock": 413,
-        "displayClock": "6:53",
-        "period": 1,
+        "clock": 29,
+        "displayClock": "0:29",
+        "period": 2,
         "type": {
           "id": "2",
           "name": "STATUS_IN_PROGRESS",
           "state": "in",
           "completed": false,
           "description": "In Progress",
-          "detail": "6:53 - 1st Quarter",
-          "shortDetail": "6:53 - 1st"
+          "detail": "0:29 - 2nd Quarter",
+          "shortDetail": "0:29 - 2nd"
         }
       }
     },
@@ -1342,7 +1357,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $74",
-              "numberAvailable": 5047,
+              "numberAvailable": 4971,
               "links": [
                 {
                   "href": "https://www.vividseats.com/green-bay-packers-tickets-green-bay-lambeau-field-3-7-2026/production/6489958?wsUser=717"
@@ -1569,7 +1584,7 @@
                 "over": {
                   "close": {
                     "line": "o43.5",
-                    "odds": "-102",
+                    "odds": "-106",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1603,7 +1618,7 @@
                 "under": {
                   "close": {
                     "line": "u43.5",
-                    "odds": "-118",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2422,8 +2437,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $20",
-              "numberAvailable": 1142,
+              "summary": "Tickets as low as $19",
+              "numberAvailable": 1128,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tennessee-titans-tickets-nashville-nissan-stadium-3-2-2027/production/6493539?wsUser=717"
@@ -3502,8 +3517,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $102",
-              "numberAvailable": 1237,
+              "summary": "Tickets as low as $110",
+              "numberAvailable": 1262,
               "links": [
                 {
                   "href": "https://www.vividseats.com/new-york-giants-tickets-east-rutherford-metlife-stadium-3-5-2027/production/6494180?wsUser=717"
@@ -4582,8 +4597,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $65",
-              "numberAvailable": 688,
+              "summary": "Tickets as low as $62",
+              "numberAvailable": 662,
               "links": [
                 {
                   "href": "https://www.vividseats.com/pittsburgh-steelers-tickets-pittsburgh-acrisure-stadium-3-1-2027/production/6495077?wsUser=717"
@@ -5663,7 +5678,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $42",
-              "numberAvailable": 2557,
+              "numberAvailable": 2454,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tampa-bay-buccaneers-tickets-tampa-raymond-james-stadium-3-8-2027/production/6496283?wsUser=717"
@@ -6742,8 +6757,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $65",
-              "numberAvailable": 1801,
+              "summary": "Tickets as low as $66",
+              "numberAvailable": 1771,
               "links": [
                 {
                   "href": "https://www.vividseats.com/washington-commanders-tickets-landover-northwest-stadium-3-8-2026/production/6493330?wsUser=717"
@@ -7822,8 +7837,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $97",
-              "numberAvailable": 1049,
+              "summary": "Tickets as low as $93",
+              "numberAvailable": 980,
               "links": [
                 {
                   "href": "https://www.vividseats.com/carolina-panthers-tickets-charlotte-bank-of-america-stadium-3-7-2026/production/6488725?wsUser=717"
@@ -8902,8 +8917,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $36",
-              "numberAvailable": 1189,
+              "summary": "Tickets as low as $37",
+              "numberAvailable": 1166,
               "links": [
                 {
                   "href": "https://www.vividseats.com/houston-texans-tickets-houston-nrg-stadium-3-2-2026/production/6490002?wsUser=717"
@@ -9982,8 +9997,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $25",
-              "numberAvailable": 2960,
+              "summary": "Tickets as low as $26",
+              "numberAvailable": 2921,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arizona-cardinals-tickets-glendale-state-farm-stadium-3-6-2026/production/6487016?wsUser=717"
@@ -11062,8 +11077,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $156",
-              "numberAvailable": 1247,
+              "summary": "Tickets as low as $154",
+              "numberAvailable": 1231,
               "links": [
                 {
                   "href": "https://www.vividseats.com/las-vegas-raiders-tickets-las-vegas-allegiant-stadium-3-1-2026/production/6491177?wsUser=717"
@@ -12142,8 +12157,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $167",
-              "numberAvailable": 1110,
+              "summary": "Tickets as low as $172",
+              "numberAvailable": 1089,
               "links": [
                 {
                   "href": "https://www.vividseats.com/los-angeles-rams-tickets-inglewood-sofi-stadium-3-4-2026/production/6491606?wsUser=717"
@@ -12228,7 +12243,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-210",
+                    "odds": "-218",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -12260,7 +12275,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+175",
+                    "odds": "+181",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -13222,8 +13237,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $159",
-              "numberAvailable": 1778,
+              "summary": "Tickets as low as $156",
+              "numberAvailable": 1747,
               "links": [
                 {
                   "href": "https://www.vividseats.com/minnesota-vikings-tickets-minneapolis-us-bank-stadium-3-6-2027/production/6492310?wsUser=717"
@@ -14304,7 +14319,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $127",
-              "numberAvailable": 3335,
+              "numberAvailable": 3329,
               "links": [
                 {
                   "href": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-5-2026/production/6491112?wsUser=717"
@@ -15734,6 +15749,21 @@
     ],
     "Baltimore Ravens": [
       {
+        "longComment": "Kone has practiced in full in each of his last five sessions since being designated to return from injured reserve Dec. 9. However, he's still not ready to be activated from IR despite being in the final stages of his recovery from a quad injury that he sustained during training camp in August. Kone's next chance to make his 2026 regular-season debut is Week 16 against the Browns on Sunday, Dec. 27.",
+        "status": "Injured Reserve",
+        "athlete": {
+          "displayName": "Bilhal Kone",
+          "position": "CB"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
         "longComment": "Walker was already ruled out for Sunday's game against the Steelers due to a knee injury that he picked up in Week 14 against the Buccaneers. He'll now be required to miss the final four games of the regular season, so the only way he can play again in 2026 is if the Ravens, who have a 5-8 record, qualify for the playoffs. Walker will finish the regular season with seven catches on 14 targets for 179 yards and a touchdown along with 15 kickoff returns for 404 yards and another score across 12 games.",
         "status": "Injured Reserve",
         "athlete": {
@@ -15841,6 +15871,21 @@
     ],
     "Buffalo Bills": [
       {
+        "longComment": "Jackson injured his head in the first quarter, and the second-year pro has been diagnosed by medical staff with a concussion. He'll have to progress through and clear the league's five-step protocol in order to be available for the Bills' Week 16 tilt against the Broncos on Christmas Day. Greg Gaines and DeWayne Carter will see more defensive snaps for the rest of Saturday's game in Jackson's absence.",
+        "status": "Questionable",
+        "athlete": {
+          "displayName": "Landon Jackson",
+          "position": "DE"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
         "longComment": "Smith entered Saturday deemed questionable to play, but NFL reporter Jordan Schultz reported early in the day that the veteran pass rusher wasn't expected to suit up. That indeed will be the case, as Rousseau is officially out for the second straight game. His next chance to play will be next Friday (Christmas Day) in Denver.",
         "status": "Out",
         "athlete": {
@@ -15903,6 +15948,21 @@
     ],
     "Carolina Panthers": [
       {
+        "longComment": "Ekwonu is in the final stages of his recovery from a torn patellar tendon that he sustained in January. He's not quite ready to make his 2026 debut, so his next opportunity to do so is Week 16 against the Steelers on Sunday, Dec. 27.",
+        "status": "Out",
+        "athlete": {
+          "displayName": "Ikem Ekwonu",
+          "position": "OT"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
         "longComment": "Franks' placement on injured reserve means he will miss the last four games of the regular season, although he would be eligible to return for the wild-card round of the playoffs if the Panthers qualified. Franks' absence means more offensive snaps are available for both Mitchell Evans and Ja'Tavion Sanders, especially if Darren Waller (knee) doesn't play Sunday against the Bengals.",
         "status": "Injured Reserve",
         "athlete": {
@@ -15938,21 +15998,6 @@
         "athlete": {
           "displayName": "Damien Lewis",
           "position": "G"
-        },
-        "depthChartPosition": null,
-        "depthChartOrder": null,
-        "source": {
-          "id": "1",
-          "description": "basic/manual",
-          "state": "basic"
-        }
-      },
-      {
-        "longComment": "Ekwonu opened the regular season on the Panthers' reserve/PUP list while recovering from a torn patellar tendon in his right knee that he sustained in January. He was cleared to return to practice Dec. 9, and he was a limited participant in all three practices during Week 15 prep. Ekwonu would need to be activated from the PUP list in order to be available for Sunday's game against the Bengals.",
-        "status": "Out",
-        "athlete": {
-          "displayName": "Ikem Ekwonu",
-          "position": "OT"
         },
         "depthChartPosition": null,
         "depthChartOrder": null,
@@ -16177,11 +16222,11 @@
     ],
     "Cincinnati Bengals": [
       {
-        "longComment": "Perine popped up on the injury report Thursday with a limited session due to a hip issue. He didn't practice at all Friday and entered the weekend deemed questionable to suit up. However, if Perine was trending toward not playing Sunday, the Bengals would have likely elevated a running back from the practice squad. With that in mind, fantasy managers who roster Perine have reason for optimism about his likelihood of suiting up, though he may not be at 100 percent if he does play and would presumably remain the backup to Chase Brown.",
-        "status": "Questionable",
+        "longComment": "Burks was designated to return from IR on Wednesday, and he drew the questionable tag after logging three consecutive full practices. However, he's not quite ready to return to action and will end up missing a fifth consecutive game due to a groin injury. Burks' next chance to play is Week 16 against the Colts on Boxing Day.",
+        "status": "Injured Reserve",
         "athlete": {
-          "displayName": "Samaje Perine",
-          "position": "RB"
+          "displayName": "Oren Burks",
+          "position": "LB"
         },
         "depthChartPosition": null,
         "depthChartOrder": null,
@@ -16192,11 +16237,11 @@
         }
       },
       {
-        "longComment": "Burks has been cleared to return to practice after being placed on IR in late November with a groin injury. The team has until Jan. 6 to activate Burks before he reverts to IR for the remainder of the 2026 season. The 31-year-old's return increases the Bengals' depth behind starting linebacker Demetrius Knight, Barrett Carter and Swayze Bozeman.",
-        "status": "Injured Reserve",
+        "longComment": "Perine popped up on the injury report Thursday with a limited session due to a hip issue. He didn't practice at all Friday and entered the weekend deemed questionable to suit up. However, if Perine was trending toward not playing Sunday, the Bengals would have likely elevated a running back from the practice squad. With that in mind, fantasy managers who roster Perine have reason for optimism about his likelihood of suiting up, though he may not be at 100 percent if he does play and would presumably remain the backup to Chase Brown.",
+        "status": "Questionable",
         "athlete": {
-          "displayName": "Oren Burks",
-          "position": "LB"
+          "displayName": "Samaje Perine",
+          "position": "RB"
         },
         "depthChartPosition": null,
         "depthChartOrder": null,
@@ -16930,6 +16975,21 @@
     ],
     "Kansas City Chiefs": [
       {
+        "longComment": "Moore missed three games due to an ankle injury before returning for Week 14 against the Bengals. Fred Johnson would be the top candidate to start at left tackle if Moore cannot play Monday.",
+        "status": "Questionable",
+        "athlete": {
+          "displayName": "Jaylon Moore",
+          "position": "OT"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
         "longComment": "Sneed has been on IR since Oct. 31 due to a knee injury. He was designated to return Dec. 8 and fully participated in all three practices this week. That seemingly gives him a good chance of making his return Monday, though he'd first need to be activated from injured reserve.",
         "status": "Injured Reserve",
         "athlete": {
@@ -16950,21 +17010,6 @@
         "athlete": {
           "displayName": "Bryson Eason",
           "position": "DT"
-        },
-        "depthChartPosition": null,
-        "depthChartOrder": null,
-        "source": {
-          "id": "1",
-          "description": "basic/manual",
-          "state": "basic"
-        }
-      },
-      {
-        "longComment": "questionable",
-        "status": "Questionable",
-        "athlete": {
-          "displayName": "Jaylon Moore",
-          "position": "OT"
         },
         "depthChartPosition": null,
         "depthChartOrder": null,
@@ -17237,6 +17282,21 @@
       }
     ],
     "Miami Dolphins": [
+      {
+        "longComment": "Moore continues to progress in his recovery from an ankle injury that he sustained during preseason action in late August. He's not quite ready to return from injured reserve, so his next chance to make his 2026 regular-season debut is Week 16 against the Chargers on Sunday, Dec. 27.",
+        "status": "Injured Reserve",
+        "athlete": {
+          "displayName": "Trey Moore",
+          "position": "LB"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
       {
         "longComment": "Now that Willis is officially activated from IR, he will be available to start Sunday against the Packers, per Ian Rapoport of NFL Network. Willis appeared in 11 regular-season games for the Packers between 2024 and 2025 (including three starts). Kyle McCord will revert to backup duties now that Willis is back at the helm for the Dolphins.",
         "status": "Questionable",
@@ -17591,6 +17651,21 @@
     ],
     "New York Giants": [
       {
+        "longComment": "Black strung together three-straight full practices during Week 15 prep, but the second-year defensive back is not quite ready to be activated from injured reserve. He's in the final stages of his recovery from a groin injury that landed him on IR to open the regular season. Black's next chance to play is Week 16 against the Lions on Monday, Dec. 28.",
+        "status": "Injured Reserve",
+        "athlete": {
+          "displayName": "Korie Black",
+          "position": "CB"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
         "longComment": "A shoulder injury prevented Mauigoa from practicing all week, so either Josh Sills or Aaron Stinnie will start at right guard Sunday. Mauigoa's next chance to play is Week 16 against the Lions on Monday, Dec. 28.",
         "status": "Out",
         "athlete": {
@@ -17730,7 +17805,7 @@
     ],
     "Philadelphia Eagles": [
       {
-        "longComment": "Milton couldn't finish Saturday's game after suffering a left ankle injury on a sack in the fourth quarter. He appeared to have trouble putting weight on the ankle and was ultimately carted to the locker room before being deemed questionable by the Eagles. The quarterback's use of crutches following the contest obviously doesn't provoke optimism, though it's at least a positive that he isn't in a walking boot. The Eagles have yet to offer an update on Milton, but if he's unable to suit up next Thursday against Houston, Tanner McKee would likely start at quarterback.",
+        "longComment": "This at least suggests Milton avoided a fracture, but Milton's availability for Week 16 against Houston next Thursday remains very much up in the air. The Eagles' starting quarterback was carted off Saturday against Seattle after hurting his left ankle midway through the fourth quarter, and the fact that he was still in pain following the contest suggests that the issue could be more than minor. Milton's follow-up evaluation should provide more clarity on whether Tanner McKee might need to step in.",
         "status": "Questionable",
         "athlete": {
           "displayName": "Joe Milton III",
@@ -18175,7 +18250,52 @@
     ],
     "Tennessee Titans": [
       {
-        "longComment": "questionable",
+        "longComment": "Townsend was cleared to return to practice Wednesday and strung together three limited sessions during Week 15 prep. He's not ready to be activated from IR, and his next chance to play is Week 16 against the Raiders on Sunday, Dec. 27. Thomas Morstead will handle punting duties in Townsend's absence.",
+        "status": "Injured Reserve",
+        "athlete": {
+          "displayName": "Tommy Townsend",
+          "position": "P"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
+        "longComment": "Slater is not ready to return from injured reserve, and he'll continue to be sidelined by a foot injury that he sustained in Week 3 against the Giants. His next chance to play is Week 16 against the Raiders on Sunday, Dec. 27.",
+        "status": "Injured Reserve",
+        "athlete": {
+          "displayName": "Jackson Slater",
+          "position": "G"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
+        "longComment": "Williams will remain on injured reserve for at least another week, and his next chance to play is Week 16 against the Raiders on Sunday, Dec. 27. The third-year linebacker is set to miss a sixth consecutive game while recovering from a groin injury that he sustained in Week 8 against the Bengals.",
+        "status": "Injured Reserve",
+        "athlete": {
+          "displayName": "James Williams Sr.",
+          "position": "LB"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
+        "longComment": "Skoronski is still listed as questionable, but his activation puts him on the probable side of playing Sunday against the Colts. He's missed the Titans' last five games due to a hamstring injury, and if he's cleared to return, then he would likely reclaim his starting spot at left guard while Chandler Zavala reverts to a depth role on the offensive line.",
         "status": "Questionable",
         "athlete": {
           "displayName": "Peter Skoronski",
@@ -18210,36 +18330,6 @@
         "athlete": {
           "displayName": "Truman Jones",
           "position": "DE"
-        },
-        "depthChartPosition": null,
-        "depthChartOrder": null,
-        "source": {
-          "id": "1",
-          "description": "basic/manual",
-          "state": "basic"
-        }
-      },
-      {
-        "longComment": "Townsend has been sidelined since suffering a knee injury in Week 7 versus Cleveland, and he was placed on IR on Nov. 14 with both the knee issue and an additional Achilles injury. The punter will now have a 21-day window to return to practice, and if he isn't activated from IR in that timeframe, he will be forced to miss the rest of the year.",
-        "status": "Injured Reserve",
-        "athlete": {
-          "displayName": "Tommy Townsend",
-          "position": "P"
-        },
-        "depthChartPosition": null,
-        "depthChartOrder": null,
-        "source": {
-          "id": "1",
-          "description": "basic/manual",
-          "state": "basic"
-        }
-      },
-      {
-        "longComment": "Williams has been on injured reserve since Nov. 9 while recovering from a groin injury, but the team has now opened his 21-day practice window. The linebacker will have to be activated from IR by Tennessee in that timeframe, or he'll be forced to remain on IR for the remainder of the year.",
-        "status": "Injured Reserve",
-        "athlete": {
-          "displayName": "James Williams Sr.",
-          "position": "LB"
         },
         "depthChartPosition": null,
         "depthChartOrder": null,
@@ -18415,8 +18505,8 @@
       "total": 30
     },
     "Philadelphia Eagles": {
-      "correct": 17,
-      "total": 31
+      "correct": 18,
+      "total": 32
     },
     "Pittsburgh Steelers": {
       "correct": 17,
@@ -18427,8 +18517,8 @@
       "total": 33
     },
     "Seattle Seahawks": {
-      "correct": 19,
-      "total": 32
+      "correct": 20,
+      "total": 33
     },
     "Tampa Bay Buccaneers": {
       "correct": 16,
@@ -18446,10 +18536,10 @@
   "qualityWins": {
     "Philadelphia Eagles": {
       "wins": 10,
-      "losses": 7,
-      "total": 17,
-      "winPct": 0.5882352941176471,
-      "differential": 3
+      "losses": 8,
+      "total": 18,
+      "winPct": 0.5555555555555556,
+      "differential": 2
     },
     "Dallas Cowboys": {
       "wins": 5,
@@ -18606,11 +18696,11 @@
       "differential": 6
     },
     "San Francisco 49ers": {
-      "wins": 12,
+      "wins": 11,
       "losses": 5,
-      "total": 17,
-      "winPct": 0.7058823529411765,
-      "differential": 7
+      "total": 16,
+      "winPct": 0.6875,
+      "differential": 6
     },
     "Green Bay Packers": {
       "wins": 9,
@@ -18642,10 +18732,10 @@
     },
     "Buffalo Bills": {
       "wins": 14,
-      "losses": 4,
-      "total": 18,
-      "winPct": 0.7777777777777778,
-      "differential": 10
+      "losses": 3,
+      "total": 17,
+      "winPct": 0.8235294117647058,
+      "differential": 11
     },
     "Baltimore Ravens": {
       "wins": 6,
@@ -18691,7 +18781,7 @@
     ],
     "teams": 32,
     "snapshotAt": null,
-    "checkedAt": "2026-12-20T01:43:29.998Z",
+    "checkedAt": "2026-12-20T02:40:55.555Z",
     "detail": "Using ESPN injury report."
   },
   "seasonYear": 2026,
