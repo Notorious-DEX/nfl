@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T02:40:56.380Z",
+  "lastUpdated": "2026-12-20T03:52:13.971Z",
   "currentWeek": 15,
   "games": [
     {
@@ -147,7 +147,7 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
                 "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/buf.png"
               },
-              "score": "9",
+              "score": "24",
               "linescores": [
                 {
                   "value": 6,
@@ -158,6 +158,16 @@
                   "value": 3,
                   "displayValue": "3",
                   "period": 2
+                },
+                {
+                  "value": 8,
+                  "displayValue": "8",
+                  "period": 3
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 4
                 }
               ],
               "statistics": [],
@@ -299,6 +309,16 @@
                   "value": 0,
                   "displayValue": "0",
                   "period": 2
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 3
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 4
                 }
               ],
               "statistics": [],
@@ -328,57 +348,51 @@
           "notes": [],
           "situation": {
             "lastPlay": {
-              "id": "4018731261852",
+              "id": "-548366",
               "type": {
-                "id": "60",
-                "text": "Field Goal Missed",
-                "abbreviation": "FGM"
+                "id": "61",
+                "text": "Extra Point Good",
+                "abbreviation": "XP"
               },
-              "text": "C.Santos 50 yard field goal is No Good, Wide Right, Center-S.Daly, Holder-T.Taylor.",
-              "scoreValue": 0,
+              "text": "(Tyler Bass Kick)",
+              "scoreValue": 1,
               "team": {
                 "id": "2"
               },
-              "probability": {
-                "tiePercentage": 0,
-                "homeWinPercentage": 0.4316,
-                "awayWinPercentage": 0.5684,
-                "secondsLeft": 0
-              },
-              "statYardage": 50,
+              "statYardage": 0,
               "drive": {
-                "description": "10 plays, 56 yards, 4:55",
+                "description": "7 plays, 83 yards, 2:29",
                 "start": {
-                  "yardLine": 88,
-                  "text": "CHI 12"
+                  "yardLine": 17,
+                  "text": "BUF 17"
                 },
                 "end": {
-                  "yardLine": 32,
-                  "text": "BUF 32"
+                  "yardLine": 100,
+                  "text": "CHI 0"
                 },
                 "timeElapsed": {
-                  "displayValue": "4:55"
+                  "displayValue": "2:29"
                 },
-                "result": "MISSED FG"
+                "result": "TD"
               },
               "start": {
-                "yardLine": 32,
+                "yardLine": 85,
                 "team": {
-                  "id": "3"
+                  "id": "2"
                 }
               },
               "end": {
-                "yardLine": 32,
+                "yardLine": 35,
                 "team": {
                   "id": "2"
                 }
               },
               "athletesInvolved": [
                 {
-                  "id": "2980138",
-                  "fullName": "Scott Daly",
-                  "displayName": "Scott Daly",
-                  "shortName": "S. Daly",
+                  "id": "4373678",
+                  "fullName": "Khalil Shakir",
+                  "displayName": "Khalil Shakir",
+                  "shortName": "K. Shakir",
                   "links": [
                     {
                       "rel": [
@@ -386,41 +400,38 @@
                         "desktop",
                         "athlete"
                       ],
-                      "href": "https://www.espn.com/nfl/player/_/id/2980138/scott-daly"
+                      "href": "https://www.espn.com/nfl/player/_/id/4373678/khalil-shakir"
                     }
                   ],
-                  "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2980138.png",
-                  "jersey": "46",
-                  "position": "LS",
+                  "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4373678.png",
+                  "jersey": "10",
+                  "position": "WR",
                   "team": {
-                    "id": "3"
+                    "id": "2"
                   }
                 }
               ]
             },
             "down": 1,
-            "yardLine": 32,
+            "yardLine": 35,
             "distance": 10,
-            "downDistanceText": "1st & 10 at BUF 32",
-            "shortDownDistanceText": "1st & 10",
-            "possessionText": "BUF 32",
             "isRedZone": false,
             "homeTimeouts": 3,
             "awayTimeouts": 3,
             "possession": "2"
           },
           "status": {
-            "clock": 29,
-            "displayClock": "0:29",
-            "period": 2,
+            "clock": 682,
+            "displayClock": "11:22",
+            "period": 4,
             "type": {
               "id": "2",
               "name": "STATUS_IN_PROGRESS",
               "state": "in",
               "completed": false,
               "description": "In Progress",
-              "detail": "0:29 - 2nd Quarter",
-              "shortDetail": "0:29 - 2nd"
+              "detail": "11:22 - 4th Quarter",
+              "shortDetail": "11:22 - 4th"
             },
             "isTBDFlex": false
           },
@@ -440,13 +451,13 @@
               "abbreviation": "PYDS",
               "leaders": [
                 {
-                  "displayValue": "10/16, 191 YDS",
-                  "value": 191,
+                  "displayValue": "15/25, 277 YDS, 3 TD, 1 INT",
+                  "value": 277,
                   "athlete": {
-                    "id": "4431611",
-                    "fullName": "Caleb Williams",
-                    "displayName": "Caleb Williams",
-                    "shortName": "C. Williams",
+                    "id": "3918298",
+                    "fullName": "Josh Allen",
+                    "displayName": "Josh Allen",
+                    "shortName": "J. Allen",
                     "links": [
                       {
                         "rel": [
@@ -454,21 +465,21 @@
                           "desktop",
                           "athlete"
                         ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4431611/caleb-williams"
+                        "href": "https://www.espn.com/nfl/player/_/id/3918298/josh-allen"
                       }
                     ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
-                    "jersey": "18",
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png",
+                    "jersey": "17",
                     "position": {
                       "abbreviation": "QB"
                     },
                     "team": {
-                      "id": "3"
+                      "id": "2"
                     },
                     "active": true
                   },
                   "team": {
-                    "id": "3"
+                    "id": "2"
                   }
                 }
               ]
@@ -480,13 +491,13 @@
               "abbreviation": "RYDS",
               "leaders": [
                 {
-                  "displayValue": "8 CAR, 38 YDS, 1 TD",
-                  "value": 38,
+                  "displayValue": "14 CAR, 60 YDS",
+                  "value": 60,
                   "athlete": {
-                    "id": "4608686",
-                    "fullName": "Kyle Monangai",
-                    "displayName": "Kyle Monangai",
-                    "shortName": "K. Monangai",
+                    "id": "4379399",
+                    "fullName": "James Cook III",
+                    "displayName": "James Cook III",
+                    "shortName": "J. Cook III",
                     "links": [
                       {
                         "rel": [
@@ -494,21 +505,21 @@
                           "desktop",
                           "athlete"
                         ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4608686/kyle-monangai"
+                        "href": "https://www.espn.com/nfl/player/_/id/4379399/james-cook-iii"
                       }
                     ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4608686.png",
-                    "jersey": "25",
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4379399.png",
+                    "jersey": "4",
                     "position": {
                       "abbreviation": "RB"
                     },
                     "team": {
-                      "id": "3"
+                      "id": "2"
                     },
                     "active": true
                   },
                   "team": {
-                    "id": "3"
+                    "id": "2"
                   }
                 }
               ]
@@ -520,13 +531,13 @@
               "abbreviation": "RECYDS",
               "leaders": [
                 {
-                  "displayValue": "5 REC, 109 YDS, 1 TD",
-                  "value": 109,
+                  "displayValue": "5 REC, 130 YDS, 1 TD",
+                  "value": 130,
                   "athlete": {
-                    "id": "3915416",
-                    "fullName": "DJ Moore",
-                    "displayName": "DJ Moore",
-                    "shortName": "D. Moore",
+                    "id": "4373678",
+                    "fullName": "Khalil Shakir",
+                    "displayName": "Khalil Shakir",
+                    "shortName": "K. Shakir",
                     "links": [
                       {
                         "rel": [
@@ -534,11 +545,11 @@
                           "desktop",
                           "athlete"
                         ],
-                        "href": "https://www.espn.com/nfl/player/_/id/3915416/dj-moore"
+                        "href": "https://www.espn.com/nfl/player/_/id/4373678/khalil-shakir"
                       }
                     ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915416.png",
-                    "jersey": "2",
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4373678.png",
+                    "jersey": "10",
                     "position": {
                       "abbreviation": "WR"
                     },
@@ -627,8 +638,8 @@
       ],
       "weather": {
         "displayValue": "38",
-        "temperature": 30,
-        "highTemperature": 30,
+        "temperature": 31,
+        "highTemperature": 31,
         "conditionId": "Mostly cloudy",
         "link": {
           "language": "en-US",
@@ -643,17 +654,17 @@
         }
       },
       "status": {
-        "clock": 29,
-        "displayClock": "0:29",
-        "period": 2,
+        "clock": 682,
+        "displayClock": "11:22",
+        "period": 4,
         "type": {
           "id": "2",
           "name": "STATUS_IN_PROGRESS",
           "state": "in",
           "completed": false,
           "description": "In Progress",
-          "detail": "0:29 - 2nd Quarter",
-          "shortDetail": "0:29 - 2nd"
+          "detail": "11:22 - 4th Quarter",
+          "shortDetail": "11:22 - 4th"
         }
       }
     },
@@ -1356,8 +1367,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $74",
-              "numberAvailable": 4971,
+              "summary": "Tickets as low as $83",
+              "numberAvailable": 4836,
               "links": [
                 {
                   "href": "https://www.vividseats.com/green-bay-packers-tickets-green-bay-lambeau-field-3-7-2026/production/6489958?wsUser=717"
@@ -1391,7 +1402,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -1407,7 +1418,7 @@
                     ]
                   }
                 ],
-                "displayName": "DraftKings"
+                "displayName": "Draft Kings"
               },
               "details": "GB -13.5",
               "overUnder": 43.5,
@@ -1443,14 +1454,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-900",
+                    "odds": "-930",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118190%3Foutcomes%3D0ML84695623_1",
                       "text": "Home Bet",
@@ -1475,14 +1486,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+610",
+                    "odds": "+630",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118190%3Foutcomes%3D0ML84695623_3",
                       "text": "Away Bet",
@@ -1584,7 +1595,7 @@
                 "over": {
                   "close": {
                     "line": "o43.5",
-                    "odds": "-106",
+                    "odds": "-112",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1618,7 +1629,7 @@
                 "under": {
                   "close": {
                     "line": "u43.5",
-                    "odds": "-114",
+                    "odds": "-107",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2438,7 +2449,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $19",
-              "numberAvailable": 1128,
+              "numberAvailable": 1131,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tennessee-titans-tickets-nashville-nissan-stadium-3-2-2027/production/6493539?wsUser=717"
@@ -2472,7 +2483,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -2530,7 +2541,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118230%3Foutcomes%3D0ML84695673_1",
                       "text": "Home Bet",
@@ -2562,7 +2573,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118230%3Foutcomes%3D0ML84695673_3",
                       "text": "Away Bet",
@@ -3518,7 +3529,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $110",
-              "numberAvailable": 1262,
+              "numberAvailable": 1230,
               "links": [
                 {
                   "href": "https://www.vividseats.com/new-york-giants-tickets-east-rutherford-metlife-stadium-3-5-2027/production/6494180?wsUser=717"
@@ -3552,7 +3563,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -3610,7 +3621,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118113%3Foutcomes%3D0ML84695546_1",
                       "text": "Home Bet",
@@ -3642,7 +3653,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118113%3Foutcomes%3D0ML84695546_3",
                       "text": "Away Bet",
@@ -4597,8 +4608,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $62",
-              "numberAvailable": 662,
+              "summary": "Tickets as low as $60",
+              "numberAvailable": 4781,
               "links": [
                 {
                   "href": "https://www.vividseats.com/pittsburgh-steelers-tickets-pittsburgh-acrisure-stadium-3-1-2027/production/6495077?wsUser=717"
@@ -4632,7 +4643,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -4690,7 +4701,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118049%3Foutcomes%3D0ML84695482_1",
                       "text": "Home Bet",
@@ -4722,7 +4733,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118049%3Foutcomes%3D0ML84695482_3",
                       "text": "Away Bet",
@@ -5677,8 +5688,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $42",
-              "numberAvailable": 2454,
+              "summary": "Tickets as low as $44",
+              "numberAvailable": 2417,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tampa-bay-buccaneers-tickets-tampa-raymond-james-stadium-3-8-2027/production/6496283?wsUser=717"
@@ -5712,7 +5723,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -5770,7 +5781,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118138%3Foutcomes%3D0ML84695571_1",
                       "text": "Home Bet",
@@ -5802,7 +5813,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118138%3Foutcomes%3D0ML84695571_3",
                       "text": "Away Bet",
@@ -6757,8 +6768,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $66",
-              "numberAvailable": 1771,
+              "summary": "Tickets as low as $69",
+              "numberAvailable": 1703,
               "links": [
                 {
                   "href": "https://www.vividseats.com/washington-commanders-tickets-landover-northwest-stadium-3-8-2026/production/6493330?wsUser=717"
@@ -6792,7 +6803,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -6850,7 +6861,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118056%3Foutcomes%3D0ML84695489_1",
                       "text": "Home Bet",
@@ -6882,7 +6893,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118056%3Foutcomes%3D0ML84695489_3",
                       "text": "Away Bet",
@@ -7837,8 +7848,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $93",
-              "numberAvailable": 980,
+              "summary": "Tickets as low as $96",
+              "numberAvailable": 936,
               "links": [
                 {
                   "href": "https://www.vividseats.com/carolina-panthers-tickets-charlotte-bank-of-america-stadium-3-7-2026/production/6488725?wsUser=717"
@@ -7872,7 +7883,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -7889,9 +7900,9 @@
                   }
                 ]
               },
-              "details": "CIN -3.5",
+              "details": "CIN -3",
               "overUnder": 55.5,
-              "spread": 3.5,
+              "spread": 3,
               "awayTeamOdds": {
                 "favorite": true,
                 "underdog": false,
@@ -7923,14 +7934,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+149",
+                    "odds": "+144",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118044%3Foutcomes%3D0ML84695477_1",
                       "text": "Home Bet",
@@ -7955,14 +7966,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-177",
+                    "odds": "-171",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118044%3Foutcomes%3D0ML84695477_3",
                       "text": "Away Bet",
@@ -7991,8 +8002,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "+3.5",
-                    "odds": "-123",
+                    "line": "+3",
+                    "odds": "-103",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -8000,7 +8011,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118044%3Foutcomes%3D0HC84695477P350_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118044%3Foutcomes%3D0HC84695477P300_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -8013,7 +8024,7 @@
                           "gameId": 401873129,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:CAR+3.5"
+                          "betDetails": "Spread:CAR+3"
                         }
                       }
                     }
@@ -8025,8 +8036,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "-3.5",
-                    "odds": "+102",
+                    "line": "-3",
+                    "odds": "-117",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -8034,7 +8045,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118044%3Foutcomes%3D0HC84695477N350_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118044%3Foutcomes%3D0HC84695477N300_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -8047,7 +8058,7 @@
                           "gameId": 401873129,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:CIN-3.5"
+                          "betDetails": "Spread:CIN-3"
                         }
                       }
                     }
@@ -8917,8 +8928,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $37",
-              "numberAvailable": 1166,
+              "summary": "Tickets as low as $40",
+              "numberAvailable": 1073,
               "links": [
                 {
                   "href": "https://www.vividseats.com/houston-texans-tickets-houston-nrg-stadium-3-2-2026/production/6490002?wsUser=717"
@@ -8952,7 +8963,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -9003,14 +9014,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-211",
+                    "odds": "-210",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118015%3Foutcomes%3D0ML84695448_1",
                       "text": "Home Bet",
@@ -9035,14 +9046,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+176",
+                    "odds": "+175",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118015%3Foutcomes%3D0ML84695448_3",
                       "text": "Away Bet",
@@ -9699,24 +9710,6 @@
                 "current": 99
               },
               "statistics": [],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "4-9"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "1-5"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "3-4"
-                }
-              ],
               "leaders": [
                 {
                   "name": "passingLeader",
@@ -9837,6 +9830,24 @@
                       }
                     }
                   ]
+                }
+              ],
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Any",
+                  "type": "total",
+                  "summary": "4-9"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "1-5"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "3-4"
                 }
               ]
             }
@@ -9998,7 +10009,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $26",
-              "numberAvailable": 2921,
+              "numberAvailable": 2849,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arizona-cardinals-tickets-glendale-state-farm-stadium-3-6-2026/production/6487016?wsUser=717"
@@ -10032,7 +10043,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -10090,7 +10101,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118127%3Foutcomes%3D0ML84695560_1",
                       "text": "Home Bet",
@@ -10122,7 +10133,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118127%3Foutcomes%3D0ML84695560_3",
                       "text": "Away Bet",
@@ -11077,8 +11088,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $154",
-              "numberAvailable": 1231,
+              "summary": "Tickets as low as $161",
+              "numberAvailable": 1193,
               "links": [
                 {
                   "href": "https://www.vividseats.com/las-vegas-raiders-tickets-las-vegas-allegiant-stadium-3-1-2026/production/6491177?wsUser=717"
@@ -11112,7 +11123,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -11163,14 +11174,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+241",
+                    "odds": "+243",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118240%3Foutcomes%3D0ML84695683_1",
                       "text": "Home Bet",
@@ -11195,14 +11206,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-296",
+                    "odds": "-298",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118240%3Foutcomes%3D0ML84695683_3",
                       "text": "Away Bet",
@@ -12157,8 +12168,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $172",
-              "numberAvailable": 1089,
+              "summary": "Tickets as low as $153",
+              "numberAvailable": 1049,
               "links": [
                 {
                   "href": "https://www.vividseats.com/los-angeles-rams-tickets-inglewood-sofi-stadium-3-4-2026/production/6491606?wsUser=717"
@@ -12192,7 +12203,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -12250,7 +12261,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118085%3Foutcomes%3D0ML84695518_1",
                       "text": "Home Bet",
@@ -12282,7 +12293,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118085%3Foutcomes%3D0ML84695518_3",
                       "text": "Away Bet",
@@ -12939,24 +12950,6 @@
                 "current": 99
               },
               "statistics": [],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "10-3"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "7-1"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "3-2"
-                }
-              ],
               "leaders": [
                 {
                   "name": "passingLeader",
@@ -13077,6 +13070,24 @@
                       }
                     }
                   ]
+                }
+              ],
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Any",
+                  "type": "total",
+                  "summary": "10-3"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "7-1"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "3-2"
                 }
               ]
             }
@@ -13238,7 +13249,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $156",
-              "numberAvailable": 1747,
+              "numberAvailable": 1724,
               "links": [
                 {
                   "href": "https://www.vividseats.com/minnesota-vikings-tickets-minneapolis-us-bank-stadium-3-6-2027/production/6492310?wsUser=717"
@@ -13272,7 +13283,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -13323,14 +13334,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-201",
+                    "odds": "-205",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118146%3Foutcomes%3D0ML84695579_1",
                       "text": "Home Bet",
@@ -13355,14 +13366,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+168",
+                    "odds": "+171",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118146%3Foutcomes%3D0ML84695579_3",
                       "text": "Away Bet",
@@ -14319,7 +14330,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $127",
-              "numberAvailable": 3329,
+              "numberAvailable": 3272,
               "links": [
                 {
                   "href": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-5-2026/production/6491112?wsUser=717"
@@ -14372,7 +14383,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -14430,7 +14441,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0ML84695700_1",
                       "text": "Home Bet",
@@ -14462,7 +14473,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0ML84695700_3",
                       "text": "Away Bet",
@@ -16069,6 +16080,36 @@
       }
     ],
     "Chicago Bears": [
+      {
+        "longComment": "Hicks suffered the injury in the third quarter and has been taken to the locker room for further evaluation. The Bears already lost fellow starting safety Dillon Thieneman (concussion) late in the first half, and with Cam Lewis (ankle) inactive, that leaves Skyler Thomas and Marlen Sewell as the top options at safety for as long as Hicks is sidelined.",
+        "status": "Questionable",
+        "athlete": {
+          "displayName": "Elijah Hicks",
+          "position": "S"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
+        "longComment": "Thieneman suffered the concussion after the back of his head slammed to the ground at the tail end of his interception off Josh Allen late in the second quarter, per Matt Parrino of The Syracuse Post-Standard. The Bears are now without Thieneman and Kyle Gordon the rest of the way after the latter suffered a hamstring injury during pregame warmups. With Cam Lewis (ankle) and Clark Phillips (knee) both inactive, more defensive snaps in the secondary are available for Skyler Thomas, Elijah Hicks and Marlen Sewell.",
+        "status": "Out",
+        "athlete": {
+          "displayName": "Dillon Thieneman",
+          "position": "S"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
       {
         "longComment": "Gordon injured his hamstring during pregame warmups and after the Bears had announced their list of inactive players. With Cam Lewis (ankle) and Clark Phillips (knee) both inactive, the Bears will turn to Isaac Yiadom, Elijah Jones, Skyler Thomas and Elijah Hicks for more help in the secondary.",
         "status": "Out",
@@ -17923,21 +17964,6 @@
           "description": "basic/manual",
           "state": "basic"
         }
-      },
-      {
-        "longComment": "Hunt broke his hand during the Eagles' 27-0 loss to the Colts on Sunday. A stint on injured requires a player to miss at least four games, and with the Eagles eliminated from playoff contention, that means Hunt will not suit up for the rest of the 2026 campaign. He finishes with 27 tackles (17 solo) and two pass defenses across 12 contests. Arnold Ebiketie, Mason Reiger and A.J. Epenesa -- who was signed by Philadelphia on Tuesday -- should see more rotational snaps at the edge rusher position in Hunt's absence.",
-        "status": "Injured Reserve",
-        "athlete": {
-          "displayName": "Jalyx Hunt",
-          "position": "LB"
-        },
-        "depthChartPosition": null,
-        "depthChartOrder": null,
-        "source": {
-          "id": "1",
-          "description": "basic/manual",
-          "state": "basic"
-        }
       }
     ],
     "Pittsburgh Steelers": [
@@ -18781,7 +18807,7 @@
     ],
     "teams": 32,
     "snapshotAt": null,
-    "checkedAt": "2026-12-20T02:40:55.555Z",
+    "checkedAt": "2026-12-20T03:52:13.743Z",
     "detail": "Using ESPN injury report."
   },
   "seasonYear": 2026,
