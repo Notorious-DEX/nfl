@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T02:10:20.093Z",
+  "lastUpdated": "2026-12-22T03:56:22.684Z",
   "currentWeek": 15,
   "games": [
     {
@@ -147,7 +147,7 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
                 "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/kc.png"
               },
-              "score": "14",
+              "score": "20",
               "linescores": [
                 {
                   "value": 7,
@@ -158,6 +158,16 @@
                   "value": 7,
                   "displayValue": "7",
                   "period": 2
+                },
+                {
+                  "value": 6,
+                  "displayValue": "6",
+                  "period": 3
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 4
                 }
               ],
               "statistics": [],
@@ -288,7 +298,7 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
                 "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/ne.png"
               },
-              "score": "10",
+              "score": "13",
               "linescores": [
                 {
                   "value": 7,
@@ -296,9 +306,19 @@
                   "period": 1
                 },
                 {
-                  "value": 3,
-                  "displayValue": "3",
+                  "value": 6,
+                  "displayValue": "6",
                   "period": 2
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 3
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 4
                 }
               ],
               "statistics": [],
@@ -328,51 +348,52 @@
           "notes": [],
           "situation": {
             "lastPlay": {
-              "id": "4018731391461",
+              "id": "4018731393770",
               "type": {
-                "id": "7",
-                "text": "Sack"
+                "id": "5",
+                "text": "Rush",
+                "abbreviation": "RUSH"
               },
-              "text": " (Shotgun) T.DeVito sacked at NE 23 for -3 yards (sack split by C.Jones and F.Anudike-Uzomah).",
+              "text": "R.Stevenson up the middle to KC 26 for 5 yards (M.Delane).",
               "scoreValue": 0,
               "team": {
                 "id": "17"
               },
               "probability": {
                 "tiePercentage": 0,
-                "homeWinPercentage": 0.8812,
-                "awayWinPercentage": 0.11880000000000002,
+                "homeWinPercentage": 0.8519,
+                "awayWinPercentage": 0.1481,
                 "secondsLeft": 0
               },
-              "statYardage": -3,
+              "statYardage": 5,
               "drive": {
-                "description": "2 plays, -7 yards, 0:59",
+                "description": "10 plays, 66 yards, 4:31",
                 "start": {
-                  "yardLine": 70,
-                  "text": "NE 30"
+                  "yardLine": 92,
+                  "text": "NE 8"
                 },
                 "timeElapsed": {
-                  "displayValue": "0:59"
+                  "displayValue": "4:31"
                 }
               },
               "start": {
-                "yardLine": 74,
+                "yardLine": 31,
                 "team": {
                   "id": "17"
                 }
               },
               "end": {
-                "yardLine": 77,
+                "yardLine": 26,
                 "team": {
                   "id": "17"
                 }
               },
               "athletesInvolved": [
                 {
-                  "id": "3044859",
-                  "fullName": "Chris Jones",
-                  "displayName": "Chris Jones",
-                  "shortName": "C. Jones",
+                  "id": "4569173",
+                  "fullName": "Rhamondre Stevenson",
+                  "displayName": "Rhamondre Stevenson",
+                  "shortName": "R. Stevenson",
                   "links": [
                     {
                       "rel": [
@@ -380,41 +401,41 @@
                         "desktop",
                         "athlete"
                       ],
-                      "href": "https://www.espn.com/nfl/player/_/id/3044859/chris-jones"
+                      "href": "https://www.espn.com/nfl/player/_/id/4569173/rhamondre-stevenson"
                     }
                   ],
-                  "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3044859.png",
-                  "jersey": "95",
-                  "position": "DT",
+                  "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569173.png",
+                  "jersey": "38",
+                  "position": "RB",
                   "team": {
-                    "id": "12"
+                    "id": "17"
                   }
                 }
               ]
             },
-            "down": 3,
-            "yardLine": 77,
-            "distance": 17,
-            "downDistanceText": "3rd & 17 at NE 23",
-            "shortDownDistanceText": "3rd & 17",
-            "possessionText": "NE 23",
+            "down": 2,
+            "yardLine": 26,
+            "distance": 5,
+            "downDistanceText": "2nd & 5 at KC 26",
+            "shortDownDistanceText": "2nd & 5",
+            "possessionText": "KC 26",
             "isRedZone": false,
             "homeTimeouts": 3,
-            "awayTimeouts": 3,
+            "awayTimeouts": 2,
             "possession": "17"
           },
           "status": {
-            "clock": 472,
-            "displayClock": "7:52",
-            "period": 2,
+            "clock": 223,
+            "displayClock": "3:43",
+            "period": 4,
             "type": {
               "id": "2",
               "name": "STATUS_IN_PROGRESS",
               "state": "in",
               "completed": false,
               "description": "In Progress",
-              "detail": "7:52 - 2nd Quarter",
-              "shortDetail": "7:52 - 2nd"
+              "detail": "3:43 - 4th Quarter",
+              "shortDetail": "3:43 - 4th"
             },
             "isTBDFlex": false
           },
@@ -435,8 +456,8 @@
               "abbreviation": "PYDS",
               "leaders": [
                 {
-                  "displayValue": "5/9, 85 YDS, 1 TD",
-                  "value": 85,
+                  "displayValue": "18/26, 201 YDS, 1 TD",
+                  "value": 201,
                   "athlete": {
                     "id": "4240391",
                     "fullName": "Tommy DeVito",
@@ -475,8 +496,8 @@
               "abbreviation": "RYDS",
               "leaders": [
                 {
-                  "displayValue": "13 CAR, 62 YDS, 2 TD",
-                  "value": 62,
+                  "displayValue": "24 CAR, 113 YDS, 2 TD",
+                  "value": 113,
                   "athlete": {
                     "id": "4567048",
                     "fullName": "Kenneth Walker III",
@@ -515,8 +536,8 @@
               "abbreviation": "RECYDS",
               "leaders": [
                 {
-                  "displayValue": "2 REC, 61 YDS, 1 TD",
-                  "value": 61,
+                  "displayValue": "3 REC, 75 YDS, 1 TD",
+                  "value": 75,
                   "athlete": {
                     "id": "4831959",
                     "fullName": "Eli Raridon",
@@ -652,10 +673,10 @@
         }
       ],
       "weather": {
-        "displayValue": "34",
+        "displayValue": "7",
         "temperature": 58,
         "highTemperature": 58,
-        "conditionId": "Mostly clear",
+        "conditionId": "Cloudy",
         "link": {
           "language": "en-US",
           "rel": [
@@ -669,17 +690,17 @@
         }
       },
       "status": {
-        "clock": 472,
-        "displayClock": "7:52",
-        "period": 2,
+        "clock": 223,
+        "displayClock": "3:43",
+        "period": 4,
         "type": {
           "id": "2",
           "name": "STATUS_IN_PROGRESS",
           "state": "in",
           "completed": false,
           "description": "In Progress",
-          "detail": "7:52 - 2nd Quarter",
-          "shortDetail": "7:52 - 2nd"
+          "detail": "3:43 - 4th Quarter",
+          "shortDetail": "3:43 - 4th"
         }
       }
     }
@@ -1804,7 +1825,7 @@
         }
       },
       {
-        "longComment": "Walker was placed on injured reserve Saturday after being ruled out in Week 15 with a knee injury. The late-season timing of Walker's injury pushed the move to IR, but the 25-year-old is expected to be ready for OTAs and the start of next season. The third-year pro ends 2026 with seven receptions on 14 targets for 179 yards and one touchdown.",
+        "longComment": "Walker was placed on injured reserve Saturday after being ruled out in Week 15 with a knee injury. The late-season timing of Walker's injury pushed the move to IR, but the 25-year-old is expected to be ready for OTAs. The third-year pro ends 2026 with seven receptions on 14 targets for 179 yards and one touchdown, along with 404 kickoff-return yards and another score.",
         "status": "Injured Reserve",
         "athlete": {
           "displayName": "Devontez Walker",
@@ -1838,21 +1859,6 @@
         "status": "Out",
         "athlete": {
           "displayName": "Keyon Martin",
-          "position": "CB"
-        },
-        "depthChartPosition": null,
-        "depthChartOrder": null,
-        "source": {
-          "id": "1",
-          "description": "basic/manual",
-          "state": "basic"
-        }
-      },
-      {
-        "longComment": "Kone has practiced in full in each of his last five sessions since being designated to return from injured reserve Dec. 9. However, he's still not ready to be activated from IR despite being in the final stages of his recovery from a quad injury that he sustained during training camp in August. Kone's next chance to make his 2026 regular-season debut is Week 16 against the Browns on Sunday, Dec. 27.",
-        "status": "Injured Reserve",
-        "athlete": {
-          "displayName": "Bilhal Kone",
           "position": "CB"
         },
         "depthChartPosition": null,
@@ -2050,7 +2056,7 @@
     ],
     "Chicago Bears": [
       {
-        "longComment": "Bears head coach Ben Johnson already said Gordon was unlikely to play in Week 16 after sustaining a hamstring injury in warmups Saturday night, per Jason Lieser of the Chicago Sun-Times. It's plausible the 27-year-old could be in danger of missing more time. In five games this season, Gordon has recorded 15 tackles (12 solo), including 4.0 sacks, one pass deflection and two forced fumbles.",
+        "longComment": "Bears head coach Ben Johnson already said Gordon was unlikely to play in Week 16 after sustaining a hamstring injury in warmups Saturday night before the Week 15 loss to the Bills, per Jason Lieser of the Chicago Sun-Times. It's plausible the 27-year-old could be in danger of missing more time. In five games this season, Gordon has recorded 15 tackles (12 solo), including 4.0 sacks, one pass deflection and two forced fumbles.",
         "status": "Doubtful",
         "athlete": {
           "displayName": "Kyler Gordon",
@@ -2406,6 +2412,21 @@
         "athlete": {
           "displayName": "T.J. Bass",
           "position": "G"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
+        "longComment": "Overton has not practiced since sustaining a shoulder injury in the Cowboys' Week 12 loss to the Eagles. The defensive lineman will now miss at least four games on injured reserve. Elijah Garcia and Jonathan Bullard are in line to see more defensive snaps behind starters Quinnen Williams, Otito Ogbonnia and Kenny Clark as a result.",
+        "status": "Injured Reserve",
+        "athlete": {
+          "displayName": "LT Overton",
+          "position": "DT"
         },
         "depthChartPosition": null,
         "depthChartOrder": null,
@@ -3671,6 +3692,21 @@
       }
     ],
     "New England Patriots": [
+      {
+        "longComment": "questionable",
+        "status": "Questionable",
+        "athlete": {
+          "displayName": "Reggie Gilliam",
+          "position": "FB"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
       {
         "longComment": "Now that he's on IR, Lomu is required to miss at least four games, so the earliest he could return is for the first round of the AFC playoffs if the Patriots qualified. Marcus Bryant will be the top reserve option at offensive tackle behind Morgan Moses and Will Campbell moving forward.",
         "status": "Injured Reserve",
@@ -5166,7 +5202,7 @@
     ],
     "teams": 32,
     "snapshotAt": null,
-    "checkedAt": "2026-12-22T02:10:19.855Z",
+    "checkedAt": "2026-12-22T03:56:21.827Z",
     "detail": "Using ESPN injury report."
   },
   "seasonYear": 2026,
