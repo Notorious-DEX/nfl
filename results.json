@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-27T21:09:09.955Z",
+  "lastUpdated": "2026-12-27T23:21:58.801Z",
   "version": "v0.06",
   "method": "index.html-algorithm",
   "kFactor": 20,
   "weeks": 21,
-  "correct": 313,
-  "total": 517,
+  "correct": 314,
+  "total": 519,
   "accuracy": "60.5",
   "games": [
     {
@@ -8524,6 +8524,40 @@
       "actualAwayScore": 0,
       "actualWinner": "New York Jets",
       "correct": true
+    },
+    {
+      "gameId": "401873144",
+      "seasonYear": 2026,
+      "week": 16,
+      "date": "2026-12-27T18:00Z",
+      "homeTeam": "Pittsburgh Steelers",
+      "awayTeam": "Carolina Panthers",
+      "homeScore": 18,
+      "awayScore": 23,
+      "winner": "Carolina Panthers",
+      "confidence": "medium",
+      "method": "index.html-algorithm",
+      "actualHomeScore": 6,
+      "actualAwayScore": 16,
+      "actualWinner": "Carolina Panthers",
+      "correct": true
+    },
+    {
+      "gameId": "401873149",
+      "seasonYear": 2026,
+      "week": 16,
+      "date": "2026-12-27T18:00Z",
+      "homeTeam": "Baltimore Ravens",
+      "awayTeam": "Cleveland Browns",
+      "homeScore": 20,
+      "awayScore": 22,
+      "winner": "Cleveland Browns",
+      "confidence": "low",
+      "method": "index.html-algorithm",
+      "actualHomeScore": 23,
+      "actualAwayScore": 20,
+      "actualWinner": "Baltimore Ravens",
+      "correct": false
     }
   ]
 }
