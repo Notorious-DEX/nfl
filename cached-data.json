@@ -1,662 +1,7 @@
 {
-  "lastUpdated": "2026-12-27T03:11:57.533Z",
+  "lastUpdated": "2026-12-27T04:37:13.645Z",
   "currentWeek": 16,
   "games": [
-    {
-      "id": "401873147",
-      "uid": "s:20~l:28~e:401873147",
-      "date": "2026-12-27T01:00Z",
-      "name": "Washington Commanders at Minnesota Vikings",
-      "shortName": "WSH @ MIN",
-      "season": {
-        "year": 2026,
-        "type": 2,
-        "slug": "regular-season"
-      },
-      "week": {
-        "number": 16
-      },
-      "competitions": [
-        {
-          "id": "401873147",
-          "uid": "s:20~l:28~e:401873147~c:401873147",
-          "date": "2026-12-27T01:00Z",
-          "attendance": 0,
-          "type": {
-            "id": "1",
-            "abbreviation": "STD"
-          },
-          "timeValid": true,
-          "neutralSite": false,
-          "conferenceCompetition": false,
-          "playByPlayAvailable": true,
-          "recent": true,
-          "venue": {
-            "id": "5239",
-            "fullName": "U.S. Bank Stadium",
-            "address": {
-              "city": "Minneapolis",
-              "state": "MN",
-              "country": "USA"
-            },
-            "indoor": true
-          },
-          "competitors": [
-            {
-              "id": "16",
-              "uid": "s:20~l:28~t:16",
-              "type": "team",
-              "order": 0,
-              "homeAway": "home",
-              "team": {
-                "id": "16",
-                "uid": "s:20~l:28~t:16",
-                "location": "Minnesota",
-                "name": "Vikings",
-                "abbreviation": "MIN",
-                "displayName": "Minnesota Vikings",
-                "shortDisplayName": "Vikings",
-                "color": "4f2683",
-                "alternateColor": "ffc62f",
-                "isActive": true,
-                "venue": {
-                  "id": "5239"
-                },
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "roster",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/roster/_/name/min/minnesota-vikings",
-                    "text": "Roster",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "roster",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:16&section=roster",
-                    "text": "Roster",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/stats/_/name/min/minnesota-vikings",
-                    "text": "Statistics",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:16&section=stats",
-                    "text": "Statistics",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/schedule/_/name/min",
-                    "text": "Schedule",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:16&section=scores",
-                    "text": "Schedule",
-                    "isExternal": false,
-                    "isPremium": false
-                  }
-                ],
-                "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-                "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/min.png"
-              },
-              "score": "10",
-              "linescores": [
-                {
-                  "value": 7,
-                  "displayValue": "7",
-                  "period": 1
-                },
-                {
-                  "value": 3,
-                  "displayValue": "3",
-                  "period": 2
-                },
-                {
-                  "value": 0,
-                  "displayValue": "0",
-                  "period": 3
-                }
-              ],
-              "statistics": [],
-              "curatedRank": {
-                "current": 99
-              },
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "10-4"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "5-2"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "5-2"
-                }
-              ]
-            },
-            {
-              "id": "28",
-              "uid": "s:20~l:28~t:28",
-              "type": "team",
-              "order": 1,
-              "homeAway": "away",
-              "team": {
-                "id": "28",
-                "uid": "s:20~l:28~t:28",
-                "location": "Washington",
-                "name": "Commanders",
-                "abbreviation": "WSH",
-                "displayName": "Washington Commanders",
-                "shortDisplayName": "Commanders",
-                "color": "5a1414",
-                "alternateColor": "ffb612",
-                "isActive": true,
-                "venue": {
-                  "id": "3719"
-                },
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/_/name/wsh/washington-commanders",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "roster",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/roster/_/name/wsh/washington-commanders",
-                    "text": "Roster",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "roster",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:28&section=roster",
-                    "text": "Roster",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/stats/_/name/wsh/washington-commanders",
-                    "text": "Statistics",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:28&section=stats",
-                    "text": "Statistics",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/schedule/_/name/wsh",
-                    "text": "Schedule",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:28&section=scores",
-                    "text": "Schedule",
-                    "isExternal": false,
-                    "isPremium": false
-                  }
-                ],
-                "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-                "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/wsh.png"
-              },
-              "score": "10",
-              "linescores": [
-                {
-                  "value": 0,
-                  "displayValue": "0",
-                  "period": 1
-                },
-                {
-                  "value": 3,
-                  "displayValue": "3",
-                  "period": 2
-                },
-                {
-                  "value": 7,
-                  "displayValue": "7",
-                  "period": 3
-                }
-              ],
-              "statistics": [],
-              "curatedRank": {
-                "current": 99
-              },
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "6-7-1"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "4-3-1"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "2-4"
-                }
-              ]
-            }
-          ],
-          "notes": [],
-          "situation": {
-            "lastPlay": {
-              "id": "4018731472760",
-              "type": {
-                "id": "74",
-                "text": "Official Timeout",
-                "abbreviation": "Off TO"
-              },
-              "text": "Official Timeout at 02:38.",
-              "scoreValue": 0,
-              "team": {
-                "id": "28"
-              },
-              "probability": {
-                "tiePercentage": 0,
-                "homeWinPercentage": 0.6148,
-                "awayWinPercentage": 0.3852,
-                "secondsLeft": 0
-              },
-              "statYardage": 0,
-              "drive": {
-                "description": "3 plays, -2 yards, 2:20",
-                "start": {
-                  "yardLine": 33,
-                  "text": "MIN 33"
-                },
-                "end": {
-                  "yardLine": 31,
-                  "text": "MIN 31"
-                },
-                "timeElapsed": {
-                  "displayValue": "2:20"
-                },
-                "result": "PUNT"
-              },
-              "start": {
-                "yardLine": 77,
-                "team": {
-                  "id": "28"
-                }
-              },
-              "end": {
-                "yardLine": 77,
-                "team": {
-                  "id": "28"
-                }
-              }
-            },
-            "down": 1,
-            "yardLine": 77,
-            "distance": 10,
-            "downDistanceText": "1st & 10 at WSH 23",
-            "shortDownDistanceText": "1st & 10",
-            "possessionText": "WSH 23",
-            "isRedZone": false,
-            "homeTimeouts": 3,
-            "awayTimeouts": 2,
-            "possession": "28"
-          },
-          "status": {
-            "clock": 158,
-            "displayClock": "2:38",
-            "period": 3,
-            "type": {
-              "id": "2",
-              "name": "STATUS_IN_PROGRESS",
-              "state": "in",
-              "completed": false,
-              "description": "In Progress",
-              "detail": "2:38 - 3rd Quarter",
-              "shortDetail": "2:38 - 3rd"
-            },
-            "isTBDFlex": false
-          },
-          "broadcasts": [
-            {
-              "market": "national",
-              "names": [
-                "NFL Net"
-              ]
-            }
-          ],
-          "leaders": [
-            {
-              "name": "passingYards",
-              "displayName": "Passing Leader",
-              "shortDisplayName": "PASS",
-              "abbreviation": "PYDS",
-              "leaders": [
-                {
-                  "displayValue": "10/14, 162 YDS",
-                  "value": 162,
-                  "athlete": {
-                    "id": "4426348",
-                    "fullName": "Jayden Daniels",
-                    "displayName": "Jayden Daniels",
-                    "shortName": "J. Daniels",
-                    "links": [
-                      {
-                        "rel": [
-                          "playercard",
-                          "desktop",
-                          "athlete"
-                        ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4426348/jayden-daniels"
-                      }
-                    ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png",
-                    "jersey": "5",
-                    "position": {
-                      "abbreviation": "QB"
-                    },
-                    "team": {
-                      "id": "28"
-                    },
-                    "active": true
-                  },
-                  "team": {
-                    "id": "28"
-                  }
-                }
-              ]
-            },
-            {
-              "name": "rushingYards",
-              "displayName": "Rushing Leader",
-              "shortDisplayName": "RUSH",
-              "abbreviation": "RYDS",
-              "leaders": [
-                {
-                  "displayValue": "13 CAR, 78 YDS, 1 TD",
-                  "value": 78,
-                  "athlete": {
-                    "id": "4575131",
-                    "fullName": "Jacory Croskey-Merritt",
-                    "displayName": "Jacory Croskey-Merritt",
-                    "shortName": "J. Croskey-Merritt",
-                    "links": [
-                      {
-                        "rel": [
-                          "playercard",
-                          "desktop",
-                          "athlete"
-                        ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4575131/jacory-croskey-merritt"
-                      }
-                    ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575131.png",
-                    "jersey": "22",
-                    "position": {
-                      "abbreviation": "RB"
-                    },
-                    "team": {
-                      "id": "28"
-                    },
-                    "active": true
-                  },
-                  "team": {
-                    "id": "28"
-                  }
-                }
-              ]
-            },
-            {
-              "name": "receivingYards",
-              "displayName": "Receiving Leader",
-              "shortDisplayName": "REC",
-              "abbreviation": "RECYDS",
-              "leaders": [
-                {
-                  "displayValue": "3 REC, 69 YDS",
-                  "value": 69,
-                  "athlete": {
-                    "id": "5081432",
-                    "fullName": "Antonio Williams",
-                    "displayName": "Antonio Williams",
-                    "shortName": "A. Williams",
-                    "links": [
-                      {
-                        "rel": [
-                          "playercard",
-                          "desktop",
-                          "athlete"
-                        ],
-                        "href": "https://www.espn.com/nfl/player/_/id/5081432/antonio-williams"
-                      }
-                    ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5081432.png",
-                    "jersey": "14",
-                    "position": {
-                      "abbreviation": "WR"
-                    },
-                    "team": {
-                      "id": "28"
-                    },
-                    "active": true
-                  },
-                  "team": {
-                    "id": "28"
-                  }
-                }
-              ]
-            }
-          ],
-          "format": {
-            "regulation": {
-              "periods": 4
-            },
-            "overtime": {
-              "periods": 1
-            }
-          },
-          "startDate": "2026-12-27T01:00Z",
-          "broadcast": "NFL Net",
-          "geoBroadcasts": [
-            {
-              "type": {
-                "id": "1",
-                "shortName": "TV"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "NFL Net",
-                "logo": "https://a.espncdn.com/guid/8281947e-bd6c-3a8a-9b1d-6fc957d1709a/logos/default.png",
-                "darkLogo": "https://a.espncdn.com/guid/8281947e-bd6c-3a8a-9b1d-6fc957d1709a/logos/default-dark.png"
-              },
-              "lang": "en",
-              "region": "us"
-            }
-          ],
-          "highlights": []
-        }
-      ],
-      "links": [
-        {
-          "language": "en-US",
-          "rel": [
-            "live",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/nfl/game?gameId=401873147",
-          "text": "Gamecast",
-          "shortText": "Gamecast",
-          "isExternal": false,
-          "isPremium": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "boxscore",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873147",
-          "text": "Box Score",
-          "shortText": "Box Score",
-          "isExternal": false,
-          "isPremium": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "highlights",
-            "desktop"
-          ],
-          "href": "https://www.espn.com/nfl/video?gameId=401873147",
-          "text": "Highlights",
-          "shortText": "Highlights",
-          "isExternal": false,
-          "isPremium": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "pbp",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873147",
-          "text": "Play-by-Play",
-          "shortText": "Play-by-Play",
-          "isExternal": false,
-          "isPremium": false
-        }
-      ],
-      "weather": {
-        "displayValue": "38",
-        "temperature": 28,
-        "highTemperature": 28,
-        "conditionId": "Mostly cloudy",
-        "link": {
-          "language": "en-US",
-          "rel": [
-            "55415"
-          ],
-          "href": "http://www.accuweather.com/en/us/us-bank-stadium-mn/55415/current-weather/35911_poi?lang=en-us",
-          "text": "Weather",
-          "shortText": "Weather",
-          "isExternal": true,
-          "isPremium": false
-        }
-      },
-      "status": {
-        "clock": 158,
-        "displayClock": "2:38",
-        "period": 3,
-        "type": {
-          "id": "2",
-          "name": "STATUS_IN_PROGRESS",
-          "state": "in",
-          "completed": false,
-          "description": "In Progress",
-          "detail": "2:38 - 3rd Quarter",
-          "shortDetail": "2:38 - 3rd"
-        }
-      }
-    },
     {
       "id": "401873146",
       "uid": "s:20~l:28~e:401873146",
@@ -1357,7 +702,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $28",
-              "numberAvailable": 2634,
+              "numberAvailable": 2499,
               "links": [
                 {
                   "href": "https://www.vividseats.com/atlanta-falcons-tickets-atlanta-mercedes-benz-stadium-3-3-2026/production/6487139?wsUser=717"
@@ -2437,8 +1782,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $57",
-              "numberAvailable": 1458,
+              "summary": "Tickets as low as $51",
+              "numberAvailable": 1409,
               "links": [
                 {
                   "href": "https://www.vividseats.com/miami-dolphins-tickets-miami-gardens-hard-rock-stadium-3-5-2026/production/6492070?wsUser=717"
@@ -2523,7 +1868,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+175",
+                    "odds": "+173",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2555,7 +1900,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-209",
+                    "odds": "-207",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3517,8 +2862,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $26",
-              "numberAvailable": 1647,
+              "summary": "Tickets as low as $27",
+              "numberAvailable": 1624,
               "links": [
                 {
                   "href": "https://www.vividseats.com/new-orleans-saints-tickets-new-orleans-caesars-superdome-3-2-2027/production/6493121?wsUser=717"
@@ -3603,7 +2948,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-335",
+                    "odds": "-346",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3635,7 +2980,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+270",
+                    "odds": "+278",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3672,7 +3017,7 @@
                 "home": {
                   "close": {
                     "line": "-7",
-                    "odds": "-110",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3706,7 +3051,7 @@
                 "away": {
                   "close": {
                     "line": "+7",
-                    "odds": "-109",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -4597,8 +3942,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $94",
-              "numberAvailable": 1625,
+              "summary": "Tickets as low as $92",
+              "numberAvailable": 1604,
               "links": [
                 {
                   "href": "https://www.vividseats.com/new-york-jets-tickets-east-rutherford-metlife-stadium-3-8-2027/production/6494617?wsUser=717"
@@ -5677,8 +5022,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $67",
-              "numberAvailable": 1015,
+              "summary": "Tickets as low as $68",
+              "numberAvailable": 970,
               "links": [
                 {
                   "href": "https://www.vividseats.com/pittsburgh-steelers-tickets-pittsburgh-acrisure-stadium-3-5-2027/production/6495149?wsUser=717"
@@ -5763,7 +5108,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+128",
+                    "odds": "+130",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -5795,7 +5140,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-152",
+                    "odds": "-154",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -5832,7 +5177,7 @@
                 "home": {
                   "close": {
                     "line": "+3",
-                    "odds": "-117",
+                    "odds": "-115",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -5866,7 +5211,7 @@
                 "away": {
                   "close": {
                     "line": "-3",
-                    "odds": "-102",
+                    "odds": "-104",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -6758,7 +6103,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $31",
-              "numberAvailable": 4109,
+              "numberAvailable": 3962,
               "links": [
                 {
                   "href": "https://www.vividseats.com/baltimore-ravens-tickets-baltimore-mt-bank-stadium-3-2-2026/production/6487385?wsUser=717"
@@ -6843,7 +6188,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-158",
+                    "odds": "-153",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -6875,7 +6220,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+133",
+                    "odds": "+129",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -6912,7 +6257,7 @@
                 "home": {
                   "close": {
                     "line": "-3",
-                    "odds": "-110",
+                    "odds": "-109",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -6946,7 +6291,7 @@
                 "away": {
                   "close": {
                     "line": "+3",
-                    "odds": "-109",
+                    "odds": "-110",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -7837,8 +7182,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $113",
-              "numberAvailable": 1199,
+              "summary": "Tickets as low as $107",
+              "numberAvailable": 1143,
               "links": [
                 {
                   "href": "https://www.vividseats.com/las-vegas-raiders-tickets-las-vegas-allegiant-stadium-3-8-2026/production/6491260?wsUser=717"
@@ -8917,8 +8262,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $208",
-              "numberAvailable": 1061,
+              "summary": "Tickets as low as $201",
+              "numberAvailable": 1042,
               "links": [
                 {
                   "href": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-8-2026/production/6491132?wsUser=717"
@@ -9003,7 +8348,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+128",
+                    "odds": "+131",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -9035,7 +8380,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-151",
+                    "odds": "-155",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -9998,7 +9343,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $23",
-              "numberAvailable": 2115,
+              "numberAvailable": 2055,
               "links": [
                 {
                   "href": "https://www.vividseats.com/dallas-cowboys-tickets-arlington-att-stadium-3-4-2026/production/6489520?wsUser=717"
@@ -10049,9 +9394,9 @@
                   }
                 ]
               },
-              "details": "JAX -3",
+              "details": "JAX -3.5",
               "overUnder": 54.5,
-              "spread": 3,
+              "spread": 3.5,
               "awayTeamOdds": {
                 "favorite": true,
                 "underdog": false,
@@ -10083,7 +9428,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+151",
+                    "odds": "+152",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -10115,7 +9460,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-179",
+                    "odds": "-181",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -10151,8 +9496,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "+3",
-                    "odds": "-101",
+                    "line": "+3.5",
+                    "odds": "-118",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -10160,7 +9505,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0HC84695572P300_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0HC84695572P350_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -10173,7 +9518,7 @@
                           "gameId": 401873154,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:DAL+3"
+                          "betDetails": "Spread:DAL+3.5"
                         }
                       }
                     }
@@ -10185,8 +9530,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "-3",
-                    "odds": "-119",
+                    "line": "-3.5",
+                    "odds": "-101",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -10194,7 +9539,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0HC84695572N300_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0HC84695572N350_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -10207,7 +9552,7 @@
                           "gameId": 401873154,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:JAX-3"
+                          "betDetails": "Spread:JAX-3.5"
                         }
                       }
                     }
@@ -11079,7 +10424,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $357",
-              "numberAvailable": 1105,
+              "numberAvailable": 1110,
               "links": [
                 {
                   "href": "https://www.vividseats.com/detroit-lions-tickets-detroit-ford-field-3-8-2026/production/6489904?wsUser=717"
@@ -11183,7 +10528,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-273",
+                    "odds": "-281",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -11215,7 +10560,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+224",
+                    "odds": "+230",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -11922,26 +11267,26 @@
         "record": "1-13"
       },
       "Minnesota Vikings": {
-        "offensiveRating": 19.857142857142858,
-        "defensiveRating": 16.285714285714285,
-        "rushYPG": 102.64285714285714,
-        "rushDefYPG": 109.85714285714286,
-        "passYPG": 194.57142857142858,
-        "passDefYPG": 170.57142857142858,
-        "thirdDownPct": 36.702127659574465,
+        "offensiveRating": 19.2,
+        "defensiveRating": 16.333333333333332,
+        "rushYPG": 104.06666666666666,
+        "rushDefYPG": 112.13333333333334,
+        "passYPG": 195.66666666666666,
+        "passDefYPG": 172,
+        "thirdDownPct": 36.18090452261307,
         "redZonePct": 50,
         "sacksAllowedPG": 0,
         "sacksTakenPG": 0,
-        "turnoverDiff": -31,
-        "gamesPlayed": 14,
+        "turnoverDiff": -34,
+        "gamesPlayed": 15,
         "wins": 10,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "pointsScored": 278,
-        "pointsAllowed": 228,
-        "ppg": "19.9",
+        "pointsScored": 288,
+        "pointsAllowed": 245,
+        "ppg": "19.2",
         "papg": "16.3",
-        "record": "10-4"
+        "record": "10-5"
       },
       "New England Patriots": {
         "offensiveRating": 22.428571428571427,
@@ -12164,26 +11509,26 @@
         "record": "3-11"
       },
       "Washington Commanders": {
-        "offensiveRating": 22,
-        "defensiveRating": 23.428571428571427,
-        "rushYPG": 123.28571428571429,
-        "rushDefYPG": 101.07142857142857,
-        "passYPG": 200.42857142857142,
-        "passDefYPG": 248.07142857142858,
-        "thirdDownPct": 35.19553072625698,
+        "offensiveRating": 21.666666666666668,
+        "defensiveRating": 22.533333333333335,
+        "rushYPG": 124.66666666666667,
+        "rushDefYPG": 102.6,
+        "passYPG": 199.86666666666667,
+        "passDefYPG": 245.6,
+        "thirdDownPct": 35.07853403141361,
         "redZonePct": 50,
         "sacksAllowedPG": 0,
         "sacksTakenPG": 0,
         "turnoverDiff": -18,
-        "gamesPlayed": 14,
-        "wins": 6,
+        "gamesPlayed": 15,
+        "wins": 7,
         "losses": 7,
         "ties": 1,
-        "pointsScored": 308,
-        "pointsAllowed": 328,
-        "ppg": "22.0",
-        "papg": "23.4",
-        "record": "6-7-1"
+        "pointsScored": 325,
+        "pointsAllowed": 338,
+        "ppg": "21.7",
+        "papg": "22.5",
+        "record": "7-7-1"
       }
     },
     "rankings": {
@@ -12202,7 +11547,7 @@
       "Baltimore Ravens": {
         "rushOffRank": 11,
         "passOffRank": 18,
-        "rushDefRank": 10,
+        "rushDefRank": 9,
         "passDefRank": 21
       },
       "Buffalo Bills": {
@@ -12262,7 +11607,7 @@
       "Houston Texans": {
         "rushOffRank": 30,
         "passOffRank": 8,
-        "rushDefRank": 14,
+        "rushDefRank": 13,
         "passDefRank": 9
       },
       "Indianapolis Colts": {
@@ -12310,7 +11655,7 @@
       "Minnesota Vikings": {
         "rushOffRank": 22,
         "passOffRank": 27,
-        "rushDefRank": 13,
+        "rushDefRank": 14,
         "passDefRank": 2
       },
       "New England Patriots": {
@@ -12376,7 +11721,7 @@
       "Washington Commanders": {
         "rushOffRank": 10,
         "passOffRank": 25,
-        "rushDefRank": 9,
+        "rushDefRank": 10,
         "passDefRank": 31
       }
     },
@@ -12858,7 +12203,7 @@
     ],
     "Carolina Panthers": [
       {
-        "longComment": "Ekwonu is still listed as questionable, but his activation from the PUP indicates that he should make his 2026 debut Sunday against the Steelers. If he does play, then it would be his first game since suffering a torn patellar tendon in January. He figures to reclaim his starting spot at left tackle while Rasheed walker and Stone Forsythe provide depth at the position.",
+        "longComment": "Ekwonu is still listed as questionable, but his activation from the PUP indicates that he should make his 2026 debut Sunday against the Steelers. If he does play, then it would be his first game since suffering a torn patellar tendon in January. He figures to reclaim his starting spot at left tackle while Rasheed Walker and Stone Forsythe provide depth at the position.",
         "status": "Questionable",
         "athlete": {
           "displayName": "Ikem Ekwonu",
@@ -14548,7 +13893,7 @@
     ],
     "New York Jets": [
       {
-        "longComment": "It now appears Parham will not be available for Sunday's AFC East tilt due to a knee injury he sustained against the Cardinals in Week 15. Jordan Meredith would likely start at left guard in Parham's absence.",
+        "longComment": "It now appears Parham will not be available for Sunday's AFC East tilt due to a knee injury he sustained against the Cardinals in Week 15. Jordan Meredith would likely start at left guard in Parham's potential absence.",
         "status": "Doubtful",
         "athlete": {
           "displayName": "Dylan Parham",
@@ -15192,8 +14537,23 @@
     ],
     "Washington Commanders": [
       {
-        "longComment": "Wise went to the locker room in the second quarter, and his right shoulder injury is severe enough for him to be sidelined for the rest of Saturday's contest. Jer'Zhan Newton and Daniel Ekuale will operate in larger roles defensively in the second half in Wise's absence.",
+        "longComment": "Butler appeared to injure his hamstring while on punt coverage during the fourth quarter, and he's being evaluated by medical staff to determine whether he can return. With Quan Martin (groin) inactive, Butler's injury leaves Tyler Owens as the lone reserve option at safety behind starters Jeremy Reaves and Nick Cross.",
         "status": "Questionable",
+        "athlete": {
+          "displayName": "Percy Butler",
+          "position": "S"
+        },
+        "depthChartPosition": null,
+        "depthChartOrder": null,
+        "source": {
+          "id": "1",
+          "description": "basic/manual",
+          "state": "basic"
+        }
+      },
+      {
+        "longComment": "Wise went to the locker room in the second quarter, and his right shoulder injury is severe enough for him to be sidelined for the rest of Saturday's contest. Jer'Zhan Newton and Daniel Ekuale will operate in larger roles defensively in the second half in Wise's absence.",
+        "status": "Out",
         "athlete": {
           "displayName": "Deatrich Wise Jr.",
           "position": "DE"
@@ -15646,7 +15006,7 @@
     ],
     "teams": 32,
     "snapshotAt": null,
-    "checkedAt": "2026-12-27T03:11:57.148Z",
+    "checkedAt": "2026-12-27T04:37:12.879Z",
     "detail": "Using ESPN injury report."
   },
   "seasonYear": 2026,
