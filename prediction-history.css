@@ -176,3 +176,16 @@ tr:hover { background: rgba(255, 255, 255, 0.05); }
     table { font-size: 0.85rem; }
     th, td { padding: 0.5rem; }
 }
+
+.tagline {
+    color: #95a5a6;
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+    font-weight: 500;
+}
+.week-indicator {
+    font-size: clamp(1rem, 3vw, 1.5rem);
+    color: #3498db;
+    font-weight: bold;
+    margin: 0.5rem 0 0;
+}
+header + .back-button { margin-top: 0.25rem; }

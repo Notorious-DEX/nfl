@@ -12,9 +12,12 @@
     <div class="container">
         <header style="text-align:left !important;">
             <img src="logo.png?v=4" alt="BROpicks" style="height:96px;margin:0 0 6px 0;display:block;">
-            <p class="tagline">Prediction History</p>
-            <a href="index.html" class="back-button">← Back to Predictions</a>
+            <div style="font-size:13px;color:#a1a1a6;">v0.19</div>
+            <p class="tagline">Advanced NFL Predictions & Matchup Analysis</p>
+            <div class="week-indicator" id="weekIndicator">Loading...</div>
         </header>
+
+        <a href="index.html" class="back-button">← Back to Predictions</a>
 
         <div id="statsOverview" class="stats-overview">
             <div class="stat-card">
@@ -105,5 +108,14 @@
     <button id="backToTop" title="Back to top">↑</button>
     <script src="prediction-history.js"></script>
     <script src="copyright-year.js"></script>
+<script>
+fetch('data/season-calendar.json').then(r => r.json()).then(d => {
+    const el = document.getElementById('weekIndicator');
+    const n = d && d.espnWeek;
+    if (!el || n == null) return;
+    const rounds = {19:'Wild Card Round',20:'Divisional Round',21:'Conference Championships',22:'Super Bowl'};
+    el.textContent = n <= 18 ? ('Week ' + n) : (rounds[n] || ('Week ' + n));
+}).catch(() => {});
+</script>
 </body>
 </html>
