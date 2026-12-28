@@ -169,7 +169,9 @@ function renderTable() {
             '<tr id="why-' + game.gameId + '" class="why-details" style="display:none"><td colspan="10" style="background:#1a1a1a;padding:1rem;border-radius:8px">' +
             '<strong>Predicted:</strong> ' + game.winner + ' ' + game.awayScore + '-' + game.homeScore + ' (' + confidence + ')<br>' +
             '<strong>Actual:</strong> ' + (game.actualWinner || 'TBD') + ' ' + (game.actualAwayScore||'-') + '-' + (game.actualHomeScore||'-') + '<br>' +
-            '<em>Full calculation breakdown (efficiency ratings, matchups, injuries, Elo) is shown pre-game. Persist calculations in predictions.json to display the exact same reasons here after the game.</em>' +
+            '<strong>Pick:</strong> ' + game.winner + ' ' + game.awayScore + '-' + game.homeScore + ' (' + confidence + ' confidence)<br>' +
+            '<strong>Result:</strong> ' + (game.actualWinner || 'TBD') + ' ' + (game.actualAwayScore||'-') + '-' + (game.actualHomeScore||'-') + '<br>' +
+            (game.correct ? '<span style="color:#a3e635">Correct</span>' : '<span style="color:#f87171">Incorrect</span>') +
             '</td></tr>';
     }).join('');
 }

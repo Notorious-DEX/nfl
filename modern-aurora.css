@@ -1,4 +1,4 @@
-/* Graphite + Lime modern redesign */
+/* Graphite + Lime — keep team-colored cards */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 :root {
@@ -12,21 +12,16 @@
   --radius: 12px;
 }
 
-* { box-sizing: border-box; }
-
 body {
   background: var(--bg) !important;
   color: var(--text) !important;
   font-family: 'Inter', system-ui, sans-serif !important;
   font-size: 15px;
   line-height: 1.5;
-  margin: 0;
   padding: 24px !important;
 }
 
 .container { max-width: 1100px !important; margin: 0 auto !important; }
-
-header { margin-bottom: 32px !important; text-align: left !important; }
 
 header h1 {
   font-size: 32px !important;
@@ -35,93 +30,58 @@ header h1 {
   color: var(--accent) !important;
   background: none !important;
   -webkit-background-clip: unset !important;
-  margin: 0 0 4px 0 !important;
 }
 
-.tagline, .week-indicator { color: var(--muted) !important; font-size: 14px !important; font-weight: 500 !important; }
+.tagline, .week-indicator { color: var(--muted) !important; }
 
-.scoreboard {
-  background: var(--surface) !important;
-  border: 1px solid var(--border) !important;
-  border-radius: var(--radius) !important;
-  padding: 20px !important;
-  margin-bottom: 24px !important;
-  box-shadow: none !important;
-}
-
-.scoreboard-content { display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 24px !important; }
-.stats { display: flex !important; gap: 32px !important; }
-
-.stat-value {
-  font-size: 28px !important;
-  font-weight: 700 !important;
-  color: var(--text) !important;
-  background: none !important;
-  -webkit-background-clip: unset !important;
-}
-.stat-label { font-size: 12px !important; color: var(--muted) !important; text-transform: uppercase; letter-spacing: 0.05em; }
-
-.games-grid { display: grid !important; grid-template-columns: 1fr !important; gap: 16px !important; }
-
+/* Keep team-colored headers — only style the card shell */
 .game-card {
-  background: var(--surface) !important;
   border: 1px solid var(--border) !important;
   border-radius: var(--radius) !important;
   overflow: hidden !important;
-  box-shadow: none !important;
-  transition: border-color 0.15s !important;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3) !important;
 }
-.game-card:hover { border-color: rgba(163,230,53,0.5) !important; transform: none !important; box-shadow: none !important; }
+.game-card:hover { transform: translateY(-2px) !important; box-shadow: 0 8px 24px rgba(0,0,0,0.4) !important; }
 
-.game-header { padding: 16px 20px !important; background: transparent !important; border-bottom: 1px solid var(--border) !important; }
-.teams { display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 16px !important; }
-.team { display: flex !important; align-items: center !important; gap: 12px !important; flex: 1 !important; }
-.team-name { font-weight: 600 !important; font-size: 15px !important; }
-.team-record { color: var(--muted) !important; font-size: 13px !important; }
-.vs { color: var(--muted) !important; font-size: 13px !important; font-weight: 500 !important; opacity: 1 !important; }
+/* Don't override game-header background — team colors stay */
+.game-body { background: var(--surface) !important; }
 
-.game-body { padding: 16px 20px !important; background: transparent !important; }
-.winner-section { margin-bottom: 12px !important; text-align: left !important; }
-.winner-label { font-size: 11px !important; color: var(--muted) !important; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 2px !important; }
-.winner-name { font-size: 18px !important; font-weight: 700 !important; color: var(--accent) !important; background: none !important; -webkit-background-clip: unset !important; }
+.scoreboard, .week-results {
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius) !important;
+}
+.week-results-header h2, .stat-value { color: var(--text) !important; }
+.stat-label { color: var(--muted) !important; }
 
-.prediction-grid { display: flex !important; gap: 16px !important; margin-top: 12px !important; }
-.pred-stat { background: var(--surface-2) !important; border-radius: 8px !important; padding: 10px 14px !important; flex: 1 !important; }
-.pred-value { font-size: 18px !important; font-weight: 700 !important; color: var(--text) !important; }
-
-.history-button, button, a.button {
+/* Buttons match theme */
+.history-button, .back-button, button, a.button, .reset-btn {
   background: var(--surface-2) !important;
   color: var(--text) !important;
   border: 1px solid var(--border) !important;
   border-radius: 8px !important;
   padding: 8px 14px !important;
   font-weight: 500 !important;
-  font-size: 13px !important;
   text-decoration: none !important;
 }
-.history-button:hover, button:hover { background: #48484a !important; transform: none !important; opacity: 1 !important; }
+.history-button:hover, .back-button:hover, button:hover { background: #48484a !important; }
+
+.winner-name { color: var(--accent) !important; background: none !important; -webkit-background-clip: unset !important; }
+
+.pred-stat, .stat-card { background: var(--surface-2) !important; border-radius: 8px !important; }
+.pred-value { color: var(--text) !important; }
+
+.footer { border-top: 1px solid var(--border) !important; color: var(--muted) !important; }
+
+/* History page */
+.stats-overview { gap: 12px !important; }
+.filters { background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: var(--radius) !important; }
+select, input { background: var(--surface-2) !important; border: 1px solid var(--border) !important; border-radius: 8px !important; color: var(--text) !important; }
+table { background: var(--surface) !important; }
+th { background: var(--surface-2) !important; color: var(--muted) !important; font-size: 12px !important; text-transform: uppercase; }
+td { border-bottom: 1px solid var(--border) !important; }
+.why-btn { background: var(--surface-2) !important; border: 1px solid var(--border) !important; color: var(--text) !important; border-radius: 6px !important; padding: 4px 10px !important; }
+.why-details td { background: var(--surface-2) !important; }
 
 .result-winner { background: #3f6212 !important; }
 .result-loser { background: #7f1d1d !important; }
-
-.badge { background: var(--surface-2) !important; color: var(--muted) !important; font-size: 11px !important; font-weight: 500 !important; padding: 3px 8px !important; border-radius: 6px !important; }
-.confidence-high { background: #3f6212 !important; color: #d9f99d !important; }
-.confidence-medium { background: #713f12 !important; color: #fef08a !important; }
-.confidence-low { background: #3a3a3c !important; color: #d4d4d8 !important; }
-
-.footer { margin-top: 48px !important; padding-top: 24px !important; border-top: 1px solid var(--border) !important; color: var(--muted) !important; font-size: 12px !important; text-align: left !important; }
-
-.stats-overview { display: grid !important; grid-template-columns: repeat(3, 1fr) !important; gap: 12px !important; margin-bottom: 24px !important; }
-.stat-card { background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: var(--radius) !important; padding: 16px !important; }
-.filters { background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: var(--radius) !important; padding: 16px !important; margin-bottom: 20px !important; gap: 12px !important; }
-select, input { background: var(--surface-2) !important; border: 1px solid var(--border) !important; border-radius: 8px !important; color: var(--text) !important; padding: 8px 10px !important; }
-table { background: var(--surface) !important; border-radius: var(--radius) !important; overflow: hidden !important; }
-th { background: var(--surface-2) !important; color: var(--muted) !important; font-size: 12px !important; font-weight: 500 !important; text-transform: uppercase; letter-spacing: 0.04em; padding: 12px 14px !important; }
-td { padding: 12px 14px !important; border-bottom: 1px solid var(--border) !important; font-size: 13px !important; }
-.why-btn { background: var(--surface-2) !important; border: 1px solid var(--border) !important; color: var(--text) !important; border-radius: 6px !important; padding: 4px 10px !important; font-size: 12px !important; }
-
-@media (max-width: 700px) {
-  body { padding: 16px !important; }
-  .stats-overview { grid-template-columns: 1fr !important; }
-  .scoreboard-content { flex-direction: column !important; align-items: flex-start !important; }
-}
