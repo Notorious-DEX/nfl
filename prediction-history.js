@@ -154,7 +154,7 @@ function renderTable() {
             ? '<span class="week-badge playoff">' + game.playoffRound + '</span>'
             : '<span class="week-badge">Week ' + game.week + '</span>';
         const resultClass = game.correct ? 'correct' : 'incorrect';
-        return '<tr>' +
+        return '<tr data-game="' + game.gameId + '">' +
             '<td>' + weekDisplay + '</td>' +
             '<td>' + date + '</td>' +
             '<td>' + game.awayTeam + ' @ ' + game.homeTeam + '</td>' +
@@ -164,7 +164,13 @@ function renderTable() {
             '<td class="predicted">' + game.awayScore + '-' + game.homeScore + '</td>' +
             '<td class="actual">' + (game.actualAwayScore || '-') + '-' + (game.actualHomeScore || '-') + '</td>' +
             '<td class="' + resultClass + '">' + (game.correct ? '\u2705' : '\u274c') + '</td>' +
-            '</tr>';
+            '<td><button class="why-btn" onclick="toggleWhy(\'' + game.gameId + '\')">Why?</button></td>' +
+            '</tr>' +
+            '<tr id="why-' + game.gameId + '" class="why-details" style="display:none"><td colspan="10" style="background:#1a1a1a;padding:1rem;border-radius:8px">' +
+            '<strong>Predicted:</strong> ' + game.winner + ' ' + game.awayScore + '-' + game.homeScore + ' (' + confidence + ')<br>' +
+            '<strong>Actual:</strong> ' + (game.actualWinner || 'TBD') + ' ' + (game.actualAwayScore||'-') + '-' + (game.actualHomeScore||'-') + '<br>' +
+            '<em>Full calculation breakdown (efficiency ratings, matchups, injuries, Elo) is shown pre-game. Persist calculations in predictions.json to display the exact same reasons here after the game.</em>' +
+            '</td></tr>';
     }).join('');
 }
 
@@ -285,4 +291,9 @@ if (backToTopButton) {
         backToTopButton.classList.toggle('visible', window.pageYOffset > 300);
     });
     backToTopButton.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+}
+
+function toggleWhy(gameId) {
+    const row = document.getElementById('why-' + gameId);
+    if (row) row.style.display = row.style.display === 'none' ? 'table-row' : 'none';
 }
