@@ -57,14 +57,27 @@
     const homeScore = Math.max(10, Math.round(ourHomeScore));
     const awayScore = Math.max(10, Math.round(ourAwayScore));
 
+    const finalHome = homeScore === awayScore ? homeScore + 1 : homeScore;
+    const finalAway = awayScore;
+    const finalWinner = finalHome > finalAway ? homeTeam : awayTeam;
     return {
         gameId: game.id,
         date: game.date,
         homeTeam,
         awayTeam,
-        homeScore: homeScore === awayScore ? homeScore + 1 : homeScore,
-        awayScore,
-        winner: (homeScore === awayScore ? homeScore + 1 : homeScore) > awayScore ? homeTeam : awayTeam
+        homeScore: finalHome,
+        awayScore: finalAway,
+        winner: finalWinner,
+        breakdown: buildBreakdown({
+            homeTeam, awayTeam,
+            homeScore: finalHome,
+            awayScore: finalAway,
+            winner: finalWinner,
+            leagueStats, injuries, qualityWins, eloRatings,
+            week: currentWeek,
+            weather,
+            includeInjuries: true
+        })
     };
 }
 

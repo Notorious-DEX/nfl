@@ -97,6 +97,7 @@ function mergeGenerated() {
         const id = String(pick.gameId);
         const existing = official.get(id);
         if (existing) {
+            if (!existing.breakdown && pick.breakdown) existing.breakdown = pick.breakdown;
             kept += 1;
             open.push(existing);
             continue;

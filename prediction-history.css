@@ -190,3 +190,23 @@ tr:hover { background: rgba(255, 255, 255, 0.05); }
     margin: 0.5rem 0 0;
 }
 header + .back-button { margin-top: 0.25rem; }
+
+.why-panel { display: grid; gap: 12px; padding: 4px 0 8px; text-align: left; }
+.why-block {
+  background: #2c2c2e;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.why-title { font-weight: 700; margin-bottom: 8px; color: #f5f5f7; }
+.why-line { padding: 4px 0; line-height: 1.45; color: #e5e5e7; }
+.why-edge {
+  background: rgba(52, 152, 219, 0.18);
+  border-left: 3px solid #3498db;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-top: 8px;
+}
+.why-inj { margin-top: 8px; }
+.why-missing { color: #a1a1a6; }
+.why-details td { background: transparent !important; padding: 8px 0 16px !important; }

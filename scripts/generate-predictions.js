@@ -18,6 +18,7 @@ const source = [
     "const fs = require('fs');",
     "const path = require('path');",
     "const { fetch, currentNflSeasonYear } = require('./espn-fetch');",
+    "const { buildBreakdown } = require('./explain-pick');",
     body
 ].join('\n');
 

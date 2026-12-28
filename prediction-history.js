@@ -1,3 +1,34 @@
+
+function esc(value) {
+    return String(value == null ? '' : value).replace(/[&<>]/g, (c) => ({ '&': '&', '<': '<', '>': '>' }[c]));
+}
+function whyLines(items, mark) {
+    return (items || []).map((line) => '<div class="why-line">' + mark + ' ' + esc(line) + '</div>').join('');
+}
+function whyInjuries(label, rows) {
+    if (!rows || !rows.length) return '';
+    return '<div class="why-inj"><strong>' + esc(label) + ':</strong>' + rows.map((row) => {
+        const comment = row.comment ? ': ' + esc(row.comment) : '';
+        return '<div class="why-line">• ' + esc(row.name) + ' (' + esc(row.position || 'N/A') + ') - ' + esc(row.status || 'Injured') + comment + '</div>';
+    }).join('') + '</div>';
+}
+function whyPanel(game) {
+    const b = game.breakdown;
+    if (!b || !b.summary || !b.summary.length) {
+        return '<div class="why-panel"><p class="why-missing">This pick was locked before the writeup was saved.</p></div>';
+    }
+    const edges = (b.edges || []).map((edge) => '<div class="why-edge">' + esc(edge) + '</div>').join('');
+    const injuries = b.injuries
+        ? whyInjuries(game.homeTeam, b.injuries.home) + whyInjuries(game.awayTeam, b.injuries.away)
+        : '';
+    return '<div class="why-panel">' +
+        '<div class="why-block"><div class="why-title">Summary</div>' + whyLines(b.summary, '•') + '</div>' +
+        '<div class="why-block"><div class="why-title">How We Calculated This</div>' + whyLines(b.calculations, '→') + '</div>' +
+        (edges ? '<div class="why-block"><div class="why-title">Key Matchup Edges</div>' + edges + '</div>' : '') +
+        (injuries ? '<div class="why-block"><div class="why-title">Key Injuries</div>' + injuries + '</div>' : '') +
+        '</div>';
+}
+
 let allGames = [];
 let filteredGames = [];
 let currentSort = { column: 'date', direction: 'asc' };
@@ -166,13 +197,7 @@ function renderTable() {
             '<td class="' + resultClass + '">' + (game.correct ? '\u2705' : '\u274c') + '</td>' +
             '<td><button class="why-btn" onclick="toggleWhy(\'' + game.gameId + '\')">Why?</button></td>' +
             '</tr>' +
-            '<tr id="why-' + game.gameId + '" class="why-details" style="display:none"><td colspan="10" style="background:#1a1a1a;padding:1rem;border-radius:8px">' +
-            '<strong>Predicted:</strong> ' + game.winner + ' ' + game.awayScore + '-' + game.homeScore + ' (' + confidence + ')<br>' +
-            '<strong>Actual:</strong> ' + (game.actualWinner || 'TBD') + ' ' + (game.actualAwayScore||'-') + '-' + (game.actualHomeScore||'-') + '<br>' +
-            '<strong>Pick:</strong> ' + game.winner + ' ' + game.awayScore + '-' + game.homeScore + ' (' + confidence + ' confidence)<br>' +
-            '<strong>Result:</strong> ' + (game.actualWinner || 'TBD') + ' ' + (game.actualAwayScore||'-') + '-' + (game.actualHomeScore||'-') + '<br>' +
-            (game.correct ? '<span style="color:#a3e635">Correct</span>' : '<span style="color:#f87171">Incorrect</span>') +
-            '</td></tr>';
+            '<tr id="why-' + game.gameId + '" class="why-details" style="display:none"><td colspan="10">' + whyPanel(game) + '</td></tr>';
     }).join('');
 }
 

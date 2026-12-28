@@ -2844,7 +2844,7 @@
             }
 
             return `
-                <div id="${gameId}" class="game-card" style="background: linear-gradient(135deg, ${teamColor}22 0%, ${teamColor}44 100%); border: 2px solid ${teamColor}88;">
+                <div id="${gameId}" class="game-card" onclick="toggleGameCard(event, '${gameId}')" style="background: linear-gradient(135deg, ${teamColor}22 0%, ${teamColor}44 100%); border: 2px solid ${teamColor}88;">
                     <div class="game-header" style="background-color: ${teamColor}ee;">
                         <div class="game-meta">
                             <div class="badge">📅 ${gameTime}</div>
@@ -2887,7 +2887,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="game-body" onclick="showGameDetails('${gameId}')">
+                    <div class="game-body">
                         ${resultBadgeHTML ? `<div style="text-align: center; margin-bottom: 1.5rem;">${resultBadgeHTML}</div>` : ''}
 
                         ${liveScoresHTML}
@@ -2912,13 +2912,15 @@
                             </div>
                         </div>
 
-                        <div class="winner-section" style="margin-top: 1rem;">
-                            ${rationaleHTML}
-                            ${calculationsHTML}
+                        <div class="detail-hint">Why this pick</div>
+                        <div class="game-detail">
+                            <div class="winner-section" style="margin-top: 1rem;">
+                                ${rationaleHTML}
+                                ${calculationsHTML}
+                            </div>
+                            ${edgesHTML}
+                            ${injuryHTML}
                         </div>
-
-                        ${edgesHTML}
-                        ${injuryHTML}
                     </div>
                 </div>
             `;
@@ -2946,6 +2948,13 @@
 
         // Note: Prediction checking is now handled by GitHub Actions
         // which updates results.json automatically
+
+
+        function toggleGameCard(event, gameId) {
+            if (event.target.closest('a, button')) return;
+            const card = document.getElementById(gameId);
+            if (card) card.classList.toggle('open');
+        }
 
         // ===== GAME DETAILS MODAL =====
         async function showGameDetails(gameId) {

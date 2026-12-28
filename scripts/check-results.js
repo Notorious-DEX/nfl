@@ -88,7 +88,9 @@ async function checkResults() {
                 let confidence = 'medium';
                 if (scoreDiff >= 7) confidence = 'high';
                 else if (scoreDiff <= 3) confidence = 'low';
-                results.games.push({ gameId: prediction.gameId, seasonYear: nflSeasonYear(prediction.date), week: weekNumber, date: prediction.date, homeTeam: prediction.homeTeam, awayTeam: prediction.awayTeam, homeScore: prediction.homeScore, awayScore: prediction.awayScore, winner: prediction.winner, confidence, method: 'index.html-algorithm', actualHomeScore: homeScore, actualAwayScore: awayScore, actualWinner, correct });
+                const row = { gameId: prediction.gameId, seasonYear: nflSeasonYear(prediction.date), week: weekNumber, date: prediction.date, homeTeam: prediction.homeTeam, awayTeam: prediction.awayTeam, homeScore: prediction.homeScore, awayScore: prediction.awayScore, winner: prediction.winner, confidence, method: 'index.html-algorithm', actualHomeScore: homeScore, actualAwayScore: awayScore, actualWinner, correct };
+                if (prediction.breakdown) row.breakdown = prediction.breakdown;
+                results.games.push(row);
                 newChecks++;
                 console.log('  [' + (correct ? 'YES' : 'NO') + '] ' + prediction.awayTeam + ' @ ' + prediction.homeTeam + ' (Week ' + (weekNumber || '?') + ')');
             } catch (error) {
