@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2027-01-01T04:25:54.193Z",
+  "lastUpdated": "2027-01-01T11:37:01.827Z",
   "version": "v0.06",
   "method": "index.html-algorithm",
   "kFactor": 20,
   "weeks": 21,
-  "correct": 316,
-  "total": 523,
-  "accuracy": "60.4",
+  "correct": 317,
+  "total": 524,
+  "accuracy": "60.5",
   "games": [
     {
       "gameId": "401772510",
@@ -10600,6 +10600,89 @@
               "position": "CB",
               "status": "Out",
               "comment": "Adebo was unable to practice all week due to a shoulder injury that he sustained during the Giants' Week 15 win over the Browns. Deonte Banks (concussion) has also been ruled out, and with Greg Newsome (ankle) on injured reserve, the Giants will turn to Colton Hood and Korie Black to serve as the team's starting outside cornerbacks."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "gameId": "401873156",
+      "seasonYear": 2026,
+      "week": 17,
+      "date": "2027-01-01T01:15Z",
+      "homeTeam": "Cincinnati Bengals",
+      "awayTeam": "Baltimore Ravens",
+      "homeScore": 30,
+      "awayScore": 23,
+      "winner": "Cincinnati Bengals",
+      "confidence": "high",
+      "method": "index.html-algorithm",
+      "actualHomeScore": 37,
+      "actualAwayScore": 30,
+      "actualWinner": "Cincinnati Bengals",
+      "correct": true,
+      "breakdown": {
+        "summary": [
+          "Cincinnati Bengals by 7 points",
+          "Cincinnati Bengals averages 27.9 ppg"
+        ],
+        "calculations": [
+          "Efficiency Rating Formula:",
+          "Baltimore Ravens base: (22.2 OFF + 22.6 DEF allowed) / 2 = 22.4",
+          "Cincinnati Bengals base: (27.9 OFF + 25.7 DEF allowed) / 2 = 26.8",
+          "Home field advantage: +2.5 pts to Cincinnati Bengals",
+          "Cincinnati Bengals #28 rush O vs Baltimore Ravens #8 rush D: -3.0 pts",
+          "Cincinnati Bengals #1 pass O vs Baltimore Ravens #20 pass D: +2.9 pts",
+          "Baltimore Ravens #10 rush O vs Cincinnati Bengals #26 rush D: +2.4 pts",
+          "Cincinnati Bengals 3rd down efficiency (47.4%): +1.5 pts",
+          "Baltimore Ravens poor 3rd down % (34.3%): -1.5 pts",
+          "Quality wins: Baltimore Ravens (7-11 vs .500+) vs Cincinnati Bengals (5-11 vs .500+): -0.2 pts",
+          "Elo Ratings: Cincinnati Bengals 1545 vs Baltimore Ravens 1647"
+        ],
+        "edges": [
+          "Baltimore Ravens rush matchup advantage (#8 vs #28)",
+          "Cincinnati Bengals pass matchup advantage (#1 vs #20)",
+          "Baltimore Ravens rush matchup advantage (#10 vs #26)"
+        ],
+        "injuries": {
+          "home": [
+            {
+              "name": "Samaje Perine",
+              "position": "RB",
+              "status": "Questionable",
+              "comment": "For the second day in a row, Perine had his reps capped while he continues to manage a knee injury coming out of this past Saturday's 41-23 win over the Colts. While top back Chase Brown (ankle) was sidelined for that contest, Perine stepped into a lead role and delivered a career-best performance, finishing with 166 yards from scrimmage and two touchdowns on 23 touches. Though Brown is on track to play Thursday vers"
+            },
+            {
+              "name": "Swayze Bozeman",
+              "position": "LB",
+              "status": "Questionable",
+              "comment": "questionable"
+            },
+            {
+              "name": "Dax Hill",
+              "position": "CB",
+              "status": "Questionable",
+              "comment": "Hill injured his shoulder and entered the league's concussion protocol during the Bengals' 41-23 win over the Colts on Saturday. The Bengals are operating on a short week, so Hill won't have as much time to recover from his injuries before Thursday's game against the Ravens."
+            }
+          ],
+          "away": [
+            {
+              "name": "Ronnie Stanley",
+              "position": "OT",
+              "status": "Questionable",
+              "comment": "Stanley has been sidelined for back-to-back walkthrough practices to open the week as a result of an ankle injury that he suffered during Sunday's 23-20 overtime win against the Browns. The offensive lineman was unable to return to action in Week 16, and he may now be on track to miss Week 17. Stanley will have one more chance to return to practice before Thursday's matchup versus Cincinnati."
+            },
+            {
+              "name": "Mike Green",
+              "position": "LB",
+              "status": "Injured Reserve",
+              "comment": "The second-year edge rusher was placed on injured reserve ahead of Week 16 and will end up missing the final three games of the season after producing a team-high 10.0 sacks across 14 appearances, including 10 starts. The suggestion of an \"easy recovery\" would seem to indicate that Green could be ready for the offseason program next spring."
+            },
+            {
+              "name": "Jaylinn Hawkins",
+              "position": "S",
+              "status": "Injured Reserve",
+              "comment": "The safety was a surprise inactive for Week 16 against the Browns and will now miss the final two games of the season. Hawkins appeared in eight games (four starts) during the 2026 campaign and finished with 43 tackles (21 solo) and a pass breakup across 434 defensive snaps and another 43 on special teams."
             }
           ]
         }
